@@ -7,7 +7,9 @@ które zmieniły status z „wolny” na „zajęty”.
 - `.github/workflows/scrape.yml` – GitHub Actions co ~15 min uruchamia `scraper/scrape.py`
   (Python, tylko biblioteka standardowa).
 - Scraper aktualizuje `public/data/*.json` i robi commit **tylko gdy coś się zmieniło**.
-- Vercel publikuje katalog `public/` jako statyczną stronę przy każdym pushu.
+- Ten sam workflow publikuje katalog `public/` na **GitHub Pages**, gdy dane się zmieniły
+  (oraz po każdym pushu z kodem):
+  https://unnd02.github.io/nie-kazdy-musi-byc-inzynierem/
 
 ## Dane
 | plik | zawartość |
@@ -29,4 +31,4 @@ python -m http.server -d public 8000      # podgląd na http://localhost:8000
 - GitHub wyłącza harmonogram w repozytorium bez aktywności przez 60 dni. Commity z danymi
   liczą się jako aktywność, ale jeśli lista długo się nie zmienia, workflow trzeba będzie
   włączyć ponownie w zakładce Actions.
-- Repozytorium powinno być publiczne: wtedy minuty GitHub Actions są bez limitu.
+- Repozytorium powinno być publiczne: wtedy GitHub Actions działa bez limitu minut, a GitHub Pages jest za darmo.

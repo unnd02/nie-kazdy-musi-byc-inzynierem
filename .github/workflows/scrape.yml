@@ -1,12 +1,16 @@
-name: Sprawdź tematy
+name: Sprawdź tematy i opublikuj
 
 on:
   schedule:
     - cron: "*/15 * * * *"   # GitHub potrafi opóźniać harmonogram o kilka–kilkanaście minut
   workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: scrape
@@ -16,6 +20,8 @@ jobs:
   scrape:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v7
 
@@ -27,14 +33,40 @@ jobs:
         run: python scraper/scrape.py
 
       - name: Zapisz zmiany
+        id: commit
         run: |
           if [ -n "$(git status --porcelain public/data)" ]; then
-            # autor = właściciel repo: Vercel Hobby wdraża tylko commity właściciela projektu
             git config user.name "${{ github.repository_owner }}"
             git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
             git add public/data
             git commit -m "dane: $(date -u +'%Y-%m-%d %H:%M') UTC"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "Bez zmian – nic do zapisania."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
+
+  # Commity zrobione przez workflow nie uruchamiają innych workflowów,
+  # więc publikacja jest tutaj: po zmianie danych albo po zmianie kodu (push / ręczne uruchomienie).
+  deploy:
+    needs: scrape
+    if: needs.scrape.outputs.changed == 'true' || github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main   # najnowszy stan, razem z commitem danych z poprzedniego joba
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+      - id: deployment
+        uses: actions/deploy-pages@v5
