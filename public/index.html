@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nie każdy musi być inżynierem</title>
+<meta name="description" content="Kronika znikających tematów prac inżynierskich na Wydziale Elektrycznym PB.">
+<meta property="og:title" content="Nie każdy musi być inżynierem">
+<meta property="og:description" content="Kronika znikających tematów prac inżynierskich. Aktualizowana co ok. 15 minut.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <p class="kicker">Wydział Elektryczny PB · termin złożenia: koniec semestru zimowego 2027/2028</p>
+    <h1>Nie każdy musi być <span class="strike">inżynierem</span></h1>
+    <p class="lede">Kronika znikających tematów prac inżynierskich. Notujemy każdy temat, który zmienił status z „wolny” na „zajęty”, żebyś nie musiał odświeżać strony wydziału co pięć minut.</p>
+  </header>
+
+  <section class="hero" aria-live="polite">
+    <div class="hero-num"><span id="free">–</span><span class="of">/ <span id="total">–</span></span></div>
+    <div class="hero-txt">
+      <p class="hero-lbl">tematów wciąż czeka na swojego inżyniera</p>
+      <p class="hero-quip" id="quip"></p>
+    </div>
+  </section>
+
+  <section class="tiles" id="tiles"></section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Wolne tematy w czasie</h2>
+      <p class="muted">Każdy schodek w dół to czyjaś decyzja życiowa.</p>
+    </div>
+    <div class="chart" id="chart"></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head row">
+      <div>
+        <h2>Kronika</h2>
+        <p class="muted">Tematy, które przeszły z „wolny” na „zajęty”, od najnowszych.</p>
+      </div>
+      <div class="filters">
+        <select id="f-kier" aria-label="Kierunek"><option value="">Każdy kierunek</option></select>
+        <select id="f-dep" aria-label="Katedra"><option value="">Każda katedra</option></select>
+      </div>
+    </div>
+    <div id="feed"></div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Ile zostało na Twoim kierunku</h2>
+      <p class="muted">Temat może być przypisany do kilku kierunków naraz, więc liczby się nie sumują.</p>
+    </div>
+    <table class="kier" id="kier"></table>
+  </section>
+
+  <section class="card">
+    <details>
+      <summary><h2 class="inline">Zajęte, zanim zaczęliśmy patrzeć</h2> <span class="muted" id="before-count"></span></summary>
+      <p class="muted">Te tematy były zajęte już w chwili uruchomienia kroniki. Kiedy i jak szybko, nie wiadomo.</p>
+      <ol class="before" id="before"></ol>
+    </details>
+  </section>
+
+  <footer>
+    <p>Dane: <a id="src" href="#" target="_blank" rel="noopener">oficjalna lista tematów WE PB</a>, sprawdzana automatycznie co ok. 15 minut, więc godziny są przybliżone. Ostatnia zmiana danych: <span id="updated">–</span>.</p>
+    <p>Strona nieoficjalna, niezwiązana z Politechniką Białostocką. Wiążąca jest wyłącznie strona wydziału. Inżynierem zostać warto, ale nie każdy musi.</p>
+  </footer>
+</div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
