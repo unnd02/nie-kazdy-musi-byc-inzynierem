@@ -202,5 +202,17 @@
   "kierunek": "Elektronika i telekomunikacja",
   "rodzaj": "projektowo-eksperymentalna",
   "status": "temat zajęty"
+ },
+ {
+  "ts": "2026-12-09T10:16:40Z",
+  "detected_at": "2026-12-09T10:30:58Z",
+  "key": "9dbeb48448bb",
+  "number": 20,
+  "title": "Układ zabezpieczenia nadprądowego niskonapięciowego tranzystora MOSFET",
+  "supervisor": "dr hab. inż. Michał Harasimczuk",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
+  "rodzaj": "projektowo-eksperymentalna",
+  "status": "temat zajęty"
  }
 ]

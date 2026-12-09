@@ -940,8 +940,8 @@
    "supervisor": "dr hab. inż. Michał Harasimczuk",
    "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "54ba8292455b",
@@ -2341,5 +2341,5 @@
    "status": "wolny"
   }
  ],
- "updated_at": "2026-12-09T09:48:08Z"
+ "updated_at": "2026-12-09T10:30:58Z"
 }
