@@ -126,8 +126,8 @@
    "supervisor": "dr hab. Maciej Ciężkowski",
    "kierunek": "Cyfryzacja przemysłu, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "22d24de152b1",
@@ -2282,8 +2282,8 @@
    "supervisor": "dr inż. Andrzej Zankiewicz",
    "kierunek": "Elektronika i telekomunikacja",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "3a16cbd33dd2",
@@ -2319,5 +2319,5 @@
    "status": "wolny"
   }
  ],
- "updated_at": "2026-12-09T12:01:10Z"
+ "updated_at": "2026-12-09T13:31:00Z"
 }

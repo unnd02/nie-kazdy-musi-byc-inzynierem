@@ -226,5 +226,29 @@
   "kierunek": "Elektronika i telekomunikacja",
   "rodzaj": "projektowo-eksperymentalna",
   "status": "temat zajęty"
+ },
+ {
+  "ts": "2026-12-09T13:21:30Z",
+  "detected_at": "2026-12-09T13:31:00Z",
+  "key": "94dc41c106e5",
+  "number": 6,
+  "title": "Projekt i budowa dwuwymiarowego skanera laserowego LiDAR",
+  "supervisor": "dr hab. Maciej Ciężkowski",
+  "department": "Katedra Automatyki i Robotyki",
+  "kierunek": "Cyfryzacja przemysłu, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
+  "rodzaj": "projektowo-eksperymentalna",
+  "status": "temat zajęty"
+ },
+ {
+  "ts": "2026-12-09T13:21:30Z",
+  "detected_at": "2026-12-09T13:31:00Z",
+  "key": "b4497c12d022",
+  "number": 59,
+  "title": "Projekt i wykonanie modelu systemu lokalizacji w czasie rzeczywistym z wykorzystaniem techniki UWB",
+  "supervisor": "dr inż. Andrzej Zankiewicz",
+  "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
+  "kierunek": "Elektronika i telekomunikacja",
+  "rodzaj": "projektowo-eksperymentalna",
+  "status": "temat zajęty"
  }
 ]
