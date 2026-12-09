@@ -33,6 +33,11 @@ def utcnow() -> str:
     return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
 
+def to_utc(iso: str) -> str:
+    d = dt.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    return d.astimezone(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
 def fetch(url: str, retries: int = 3) -> str:
     last = None
     for attempt in range(retries):
@@ -136,6 +141,8 @@ def main() -> int:
     page = Path(a.html).read_text(encoding="utf-8") if a.html else fetch(URL)
     topics = parse(page)
     now = utcnow()
+    pm = re.search(r'article:modified_time"\s+content="([^"]+)"', page)
+    page_modified = to_utc(pm.group(1)) if pm else None
 
     state = load("topics.json", None)
     if not topics:
@@ -146,6 +153,7 @@ def main() -> int:
         return 2
 
     events = load("events.json", [])
+    when = now
     series = load("series.json", [])
 
     if state is None:
@@ -154,10 +162,14 @@ def main() -> int:
         print(f"Stan początkowy: {len(topics)} tematów, {sum(t['taken'] for t in topics)} zajętych.")
     else:
         prev = {t["key"]: t for t in state["topics"]}
+        # Godzina zdarzenia: ostatnia edycja strony wydziału, jeśli nastąpiła po ostatnio zapisanym stanie
+        # (dokładniejsze niż moment wykrycia, bo harmonogram GitHuba bywa mocno opóźniony).
+        if page_modified and state.get("updated_at", "") < page_modified <= now:
+            when = page_modified
         for t in topics:
             p = prev.get(t["key"])
             if p and not p["taken"] and t["taken"]:
-                events.append({"ts": now, "key": t["key"], "number": t["number"], "title": t["title"],
+                events.append({"ts": when, "detected_at": now, "key": t["key"], "number": t["number"], "title": t["title"],
                                "supervisor": t["supervisor"], "department": t["department"],
                                "kierunek": t["kierunek"], "rodzaj": t["rodzaj"], "status": t["status"]})
                 print(f"ZAJĘTY: {t['number']}. {t['title']} ({t['supervisor']})")
@@ -165,7 +177,7 @@ def main() -> int:
     old_topics = state.get("topics")
     state["topics"] = topics
     free = sum(not t["taken"] for t in topics)
-    point = {"ts": now, "free": free, "taken": len(topics) - free, "total": len(topics)}
+    point = {"ts": when, "free": free, "taken": len(topics) - free, "total": len(topics)}
     if not series or any(series[-1][k] != point[k] for k in ("free", "taken", "total")):
         series.append(point)
         save("series.json", series)

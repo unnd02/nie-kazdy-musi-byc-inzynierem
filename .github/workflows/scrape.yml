@@ -2,8 +2,15 @@ name: Sprawdź tematy i opublikuj
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # GitHub potrafi opóźniać harmonogram o kilka–kilkanaście minut
+    # Zapasowy harmonogram: GitHub uruchamia go nieregularnie (potrafi raz na kilka godzin).
+    # Główny wyzwalacz to zewnętrzny cron wywołujący workflow_dispatch co 15 min.
+    - cron: "*/15 * * * *"
   workflow_dispatch:
+    inputs:
+      deploy:
+        description: "Opublikuj stronę nawet bez zmian w danych"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -48,10 +55,10 @@ jobs:
           fi
 
   # Commity zrobione przez workflow nie uruchamiają innych workflowów,
-  # więc publikacja jest tutaj: po zmianie danych albo po zmianie kodu (push / ręczne uruchomienie).
+  # więc publikacja jest tutaj: po zmianie danych, po zmianie kodu (push) albo na żądanie.
   deploy:
     needs: scrape
-    if: needs.scrape.outputs.changed == 'true' || github.event_name != 'schedule'
+    if: needs.scrape.outputs.changed == 'true' || github.event_name == 'push' || inputs.deploy
     runs-on: ubuntu-latest
     timeout-minutes: 5
     environment:
