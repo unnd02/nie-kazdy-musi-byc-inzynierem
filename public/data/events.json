@@ -214,5 +214,17 @@
   "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
   "rodzaj": "projektowo-eksperymentalna",
   "status": "temat zajęty"
+ },
+ {
+  "ts": "2026-12-09T11:52:28Z",
+  "detected_at": "2026-12-09T12:01:10Z",
+  "key": "9d76dff8bd06",
+  "number": 51,
+  "title": "Parametryczne modelowanie obudów do urządzeń elektronicznych",
+  "supervisor": "dr inż. Jarosław Michał Wiater",
+  "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
+  "kierunek": "Elektronika i telekomunikacja",
+  "rodzaj": "projektowo-eksperymentalna",
+  "status": "temat zajęty"
  }
 ]
