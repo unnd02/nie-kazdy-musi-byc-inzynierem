@@ -9,6 +9,7 @@
   --grid: #efeae2;
   --red: #9d0620;          /* czerwień „temat zajęty” ze strony wydziału */
   --red-soft: #f8e9eb;
+  --green: #12805c;
   --series-1: #257de0;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -25,6 +26,7 @@
     --grid: #2c2925;
     --red: #f0828f;
     --red-soft: #3a1d21;
+    --green: #4ade80;
     --series-1: #338ced;
   }
 }
@@ -55,7 +57,7 @@ h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 6.4vw, 
 .hero-lbl { font-size: 20px; margin: 0 0 4px; }
 .hero-quip { margin: 0; color: var(--red); font-style: italic; font-family: var(--serif); font-size: 18px; }
 
-.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 20px; }
 .tile { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
 .tile b { display: block; font-size: 26px; font-variant-numeric: tabular-nums; font-weight: 600; }
 .tile span { font-size: 13px; color: var(--ink-2); }
@@ -92,6 +94,10 @@ select { font: inherit; font-size: 14px; padding: 6px 10px; border-radius: 8px; 
 .ev .t { font-weight: 600; }
 .ev .t s { text-decoration-color: var(--red); text-decoration-thickness: 1.5px; }
 .ev .m { font-size: 13px; color: var(--ink-2); }
+.pill { display: inline-block; vertical-align: 2px; margin-left: 4px; font-size: 11px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; padding: 1px 8px; border-radius: 99px; border: 1px solid currentColor; white-space: nowrap; }
+.pill.new { color: var(--green); }
+.pill.gone { color: var(--red); }
+.ev.added .q { color: var(--green); }
 .ev .q { font-size: 13px; color: var(--red); font-style: italic; font-family: var(--serif); margin-top: 2px; }
 .empty { text-align: center; padding: 28px 10px; color: var(--ink-2); }
 .empty .big { font-family: var(--serif); font-size: 22px; color: var(--ink); margin-bottom: 4px; }

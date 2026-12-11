@@ -2,7 +2,7 @@
 
 const TZ = "Europe/Warsaw";
 const $ = (s) => document.querySelector(s);
-const depName = (s) => String(s ?? "").replace(/^Katerda/, "Katedra"); // literówka na stronie wydziału
+const depName = (s) => String(s ?? "").replace(/^Katerda\b/, "Katedra"); // literówka na stronie wydziału
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fmt = (opts) => new Intl.DateTimeFormat("pl-PL", { timeZone: TZ, ...opts });
 const fDay = fmt({ weekday: "long", day: "numeric", month: "long" });
@@ -30,11 +30,20 @@ const QUIPS = [
   "Ktoś tu dziś podjął decyzję.",
   "Odhaczone. Nie przez Ciebie.",
 ];
-const quipFor = (key) => {
+const NEW_QUIPS = [
+  "Świeża dostawa z wydziału.",
+  "Pula na chwilę urosła.",
+  "Jeszcze ciepły.",
+  "Nowa nadzieja dla niezdecydowanych.",
+  "Wydział dorzucił do puli.",
+  "Kto pierwszy, ten lepszy.",
+];
+const pick = (list, key) => {
   let h = 0;
   for (const c of key) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-  return QUIPS[h % QUIPS.length];
+  return list[h % list.length];
 };
+const quipFor = (key) => pick(QUIPS, key);
 
 function heroQuip(free, total) {
   const share = total ? free / total : 0;
@@ -66,7 +75,10 @@ async function getJSON(name) {
   const total = topics.length;
   const now = new Date();
   const since = new Date(state.tracking_since);
-  events = events.map((e) => ({ ...e, d: new Date(e.ts) })).sort((a, b) => b.d - a.d);
+  // type: "taken" (wolny → zajęty) albo "added" (nowy temat); starsze wpisy nie miały pola type
+  events = events.map((e) => ({ ...e, type: e.type || "taken", d: new Date(e.ts) })).sort((a, b) => b.d - a.d);
+  const takenEv = events.filter((e) => e.type === "taken");
+  const addedEv = events.filter((e) => e.type === "added");
 
   // ---------- hero ----------
   $("#free").textContent = free;
@@ -77,10 +89,11 @@ async function getJSON(name) {
 
   // ---------- kafelki ----------
   const H = 36e5, D = 24 * H;
-  const last24 = events.filter((e) => now - e.d < D).length;
-  const last7 = events.filter((e) => now - e.d < 7 * D).length;
+  const last24 = takenEv.filter((e) => now - e.d < D).length;
+  const last7 = takenEv.filter((e) => now - e.d < 7 * D).length;
+  const added7 = addedEv.filter((e) => now - e.d < 7 * D).length;
   const spanDays = Math.min(7, (now - since) / D);
-  const rateWindow = events.filter((e) => now - e.d < 7 * D);
+  const rateWindow = takenEv.filter((e) => now - e.d < 7 * D);
   let forecast, forecastLbl;
   if (free === 0) {
     forecast = "—"; forecastLbl = "wolnych tematów już nie ma";
@@ -96,7 +109,8 @@ async function getJSON(name) {
   const tiles = [
     [last24, `${plural(last24, "temat zajęty", "tematy zajęte", "tematów zajętych")} w ciągu ostatniej doby`],
     [last7, `${plural(last7, "temat zajęty", "tematy zajęte", "tematów zajętych")} w ciągu ostatnich 7 dni`],
-    [events.length, `od ${fDate.format(since)}, kiedy zaczęliśmy liczyć`],
+    [added7, `${plural(added7, "nowy temat", "nowe tematy", "nowych tematów")} w ciągu ostatnich 7 dni`],
+    [takenEv.length, `${plural(takenEv.length, "temat zajęty", "tematy zajęte", "tematów zajętych")} od ${fDate.format(since)}, kiedy zaczęliśmy liczyć`],
     [forecast, forecastLbl],
   ];
   $("#tiles").innerHTML = tiles.map(([v, l]) => `<div class="tile"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("");
@@ -114,36 +128,55 @@ async function getJSON(name) {
   $("#f-dep").insertAdjacentHTML("beforeend", allDep.map((k) => `<option value="${esc(k)}">${esc(depName(k))}</option>`).join(""));
   let limit = 40;
   function renderFeed() {
-    const k = $("#f-kier").value, dep = $("#f-dep").value;
-    const rows = events.filter((e) => (!k || kierOf(e).includes(k)) && (!dep || e.department === dep));
+    const k = $("#f-kier").value, dep = $("#f-dep").value, typ = $("#f-type").value;
+    const rows = events.filter((e) => (!typ || e.type === typ) && (!k || kierOf(e).includes(k)) && (!dep || e.department === dep));
     if (!rows.length) {
-      const msg = events.length
-        ? `<div class="big">Tu na razie spokój.</div>Przy tych filtrach nikt jeszcze niczego nie zajął.`
-        : `<div class="big">Cisza przed burzą.</div>Od ${esc(fDate.format(since))} żaden wolny temat nie zmienił statusu. Jeszcze.`;
+      const msg = typ === "added"
+        ? `<div class="big">Nic nowego.</div>Przy tych filtrach wydział nie dorzucił jeszcze żadnego tematu.`
+        : events.length
+          ? `<div class="big">Tu na razie spokój.</div>Przy tych filtrach nikt jeszcze niczego nie zajął.`
+          : `<div class="big">Cisza przed burzą.</div>Od ${esc(fDate.format(since))} żaden wolny temat nie zmienił statusu. Jeszcze.`;
       $("#feed").innerHTML = `<div class="empty">${msg}</div>`;
       return;
     }
     let html = "", last = null;
     const counts = {};
-    for (const e of rows) counts[dayKey(e.d)] = (counts[dayKey(e.d)] || 0) + 1;
+    for (const e of rows) {
+      const c = (counts[dayKey(e.d)] ||= { taken: 0, added: 0 });
+      c[e.type]++;
+    }
     for (const e of rows.slice(0, limit)) {
       const dk = dayKey(e.d);
       if (dk !== last) {
-        const n = counts[dk];
-        html += `<div class="day">${esc(fDay.format(e.d))}<small>${n} ${plural(n, "temat", "tematy", "tematów")}</small></div>`;
+        const c = counts[dk], parts = [];
+        if (c.taken) parts.push(`${c.taken} ${plural(c.taken, "zajęty", "zajęte", "zajętych")}`);
+        if (c.added) parts.push(`${c.added} ${plural(c.added, "nowy", "nowe", "nowych")}`);
+        html += `<div class="day">${esc(fDay.format(e.d))}<small>${parts.join(" · ")}</small></div>`;
         last = dk;
       }
       const meta = [e.supervisor, depName(e.department), e.kierunek || null, e.rodzaj || null].filter(Boolean).map(esc).join(" · ");
-      html += `<div class="ev"><time datetime="${esc(e.ts)}" title="wykryto przy sprawdzeniu o tej godzinie">${esc(fTime.format(e.d))}</time>
-        <div><div class="t">${e.number != null ? esc(e.number) + ". " : ""}<s>${esc(e.title)}</s></div>
-        <div class="m">${meta}</div><div class="q">${esc(quipFor(e.key))}</div></div></div>`;
+      const cur = byKey[e.key];                       // aktualny stan tematu (numer mógł się przesunąć)
+      const num = (cur ? cur.number : e.number);
+      const numTxt = num != null ? esc(num) + ". " : "";
+      if (e.type === "added") {
+        const nowTaken = cur ? cur.taken : e.status !== "wolny";
+        const pill = nowTaken ? `<span class="pill gone">nowy, już zajęty</span>` : `<span class="pill new">nowy</span>`;
+        const quip = nowTaken ? "Długo nie poleżał." : pick(NEW_QUIPS, e.key);
+        html += `<div class="ev added"><time datetime="${esc(e.ts)}" title="moment pojawienia się na liście (z dokładnością do sprawdzenia)">${esc(fTime.format(e.d))}</time>
+          <div><div class="t">${numTxt}${nowTaken ? `<s>${esc(e.title)}</s>` : esc(e.title)} ${pill}</div>
+          <div class="m">${meta}</div><div class="q">${esc(quip)}</div></div></div>`;
+      } else {
+        html += `<div class="ev"><time datetime="${esc(e.ts)}" title="wykryto przy sprawdzeniu o tej godzinie">${esc(fTime.format(e.d))}</time>
+          <div><div class="t">${numTxt}<s>${esc(e.title)}</s></div>
+          <div class="m">${meta}</div><div class="q">${esc(quipFor(e.key))}</div></div></div>`;
+      }
     }
     if (rows.length > limit) html += `<button class="more" id="more">Pokaż starsze (${rows.length - limit})</button>`;
     $("#feed").innerHTML = html;
     const more = $("#more");
     if (more) more.onclick = () => { limit += 60; renderFeed(); };
   }
-  $("#f-kier").onchange = $("#f-dep").onchange = () => { limit = 40; renderFeed(); };
+  $("#f-kier").onchange = $("#f-dep").onchange = $("#f-type").onchange = () => { limit = 40; renderFeed(); };
   renderFeed();
 
   // ---------- kierunki ----------

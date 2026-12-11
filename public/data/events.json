@@ -1,5 +1,6 @@
 [
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "45336f4a6333",
@@ -12,6 +13,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "f597f418d5bd",
@@ -24,6 +26,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "9c313202c680",
@@ -36,6 +39,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "6ede32b7e938",
@@ -48,6 +52,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "258ad83ff46a",
@@ -60,6 +65,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "ff2b7c4ea309",
@@ -72,6 +78,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "6f004be5b47d",
@@ -84,6 +91,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "09395ca4b74f",
@@ -96,6 +104,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "84a028f03687",
@@ -108,6 +117,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "dfbd0775173c",
@@ -120,6 +130,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "c591594d283d",
@@ -132,6 +143,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "dffbe286e41a",
@@ -144,6 +156,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "99443043e11e",
@@ -156,6 +169,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "90883eeeba02",
@@ -168,6 +182,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "28e286a27e4c",
@@ -180,6 +195,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "21b60af08153",
@@ -192,6 +208,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T09:33:54Z",
   "detected_at": "2026-12-09T09:48:08Z",
   "key": "f78f13ceedef",
@@ -204,6 +221,33 @@
   "status": "temat zajęty"
  },
  {
+  "type": "added",
+  "ts": "2026-12-09T09:33:54Z",
+  "detected_at": "2026-12-09T09:48:08Z",
+  "key": "a9cc457ed9d9",
+  "number": 34,
+  "title": "Projekt i budowa trójfazowego trójpoziomowego przekształtnika NPC małej mocy do stanowiska z procesorem SHARC",
+  "supervisor": "dr inż. Marek Tomasz Korzeniewski",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Elektrotechnika, Elektrotechnika dualna",
+  "rodzaj": "projektowa",
+  "status": "wolny"
+ },
+ {
+  "type": "added",
+  "ts": "2026-12-09T09:33:54Z",
+  "detected_at": "2026-12-09T09:48:08Z",
+  "key": "1c2cd540d5b1",
+  "number": 35,
+  "title": "Projekt i budowa konsoli operatora oraz układów pomiarowych do stanowiska laboratoryjnego z procesorem SHARC",
+  "supervisor": "dr inż. Marek Tomasz Korzeniewski",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+  "rodzaj": "projektowa",
+  "status": "wolny"
+ },
+ {
+  "type": "taken",
   "ts": "2026-12-09T10:16:40Z",
   "detected_at": "2026-12-09T10:30:58Z",
   "key": "9dbeb48448bb",
@@ -216,6 +260,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T11:52:28Z",
   "detected_at": "2026-12-09T12:01:10Z",
   "key": "9d76dff8bd06",
@@ -228,6 +273,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T13:21:30Z",
   "detected_at": "2026-12-09T13:31:00Z",
   "key": "94dc41c106e5",
@@ -240,6 +286,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-09T13:21:30Z",
   "detected_at": "2026-12-09T13:31:00Z",
   "key": "b4497c12d022",
@@ -252,6 +299,33 @@
   "status": "temat zajęty"
  },
  {
+  "type": "added",
+  "ts": "2026-12-11T07:45:45Z",
+  "detected_at": "2026-12-11T07:45:45Z",
+  "key": "3e03c58b15ee",
+  "number": 61,
+  "title": "Projekt i wykonanie prototypu efektora końcowego dla robota mobilnego",
+  "supervisor": "dr inż. Adam Wolniakowski",
+  "department": "Katedra Automatyki i Robotyki",
+  "kierunek": "Cyfryzacja przemysłu",
+  "rodzaj": "projektowo-eksperymentalna",
+  "status": "wolny"
+ },
+ {
+  "type": "added",
+  "ts": "2026-12-11T07:45:45Z",
+  "detected_at": "2026-12-11T07:45:45Z",
+  "key": "a015cd558685",
+  "number": 37,
+  "title": "Projekt i wykonanie rozbudowy instalacji PV z falownikiem hybrydowym i magazynem energii",
+  "supervisor": "dr inż. Adam Kuźma",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Elektrotechnika",
+  "rodzaj": "",
+  "status": "wolny"
+ },
+ {
+  "type": "taken",
   "ts": "2026-12-11T09:30:10Z",
   "detected_at": "2026-12-11T09:31:01Z",
   "key": "06237596aabf",
@@ -264,6 +338,7 @@
   "status": "temat zajęty"
  },
  {
+  "type": "taken",
   "ts": "2026-12-11T09:30:10Z",
   "detected_at": "2026-12-11T09:31:01Z",
   "key": "559b7b9118da",
@@ -276,6 +351,98 @@
   "status": "temat zajęty"
  },
  {
+  "type": "added",
+  "ts": "2026-12-11T09:30:10Z",
+  "detected_at": "2026-12-11T09:31:01Z",
+  "key": "99cadddcf35e",
+  "number": 24,
+  "title": "Analiza parametrów pracy instalacji elektroenergetycznej obiektu komercyjnego na podstawie danych z systemu monitoringu energii",
+  "supervisor": "dr inż. Grzegorz Hołdyński",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+  "rodzaj": "eksperymentalna",
+  "status": "wolny"
+ },
+ {
+  "type": "added",
+  "ts": "2026-12-11T09:30:10Z",
+  "detected_at": "2026-12-11T09:31:01Z",
+  "key": "c3147cf2b3a1",
+  "number": 29,
+  "title": "Analiza wpływu OZE na jakość napięcia w miejskich sieciach nn",
+  "supervisor": "dr inż. Grzegorz Hołdyński",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+  "rodzaj": "eksperymentalna",
+  "status": "wolny"
+ },
+ {
+  "type": "added",
+  "ts": "2026-12-11T09:30:10Z",
+  "detected_at": "2026-12-11T09:31:01Z",
+  "key": "4344b2f131e6",
+  "number": 51,
+  "title": "Analiza i optymalizacja pracy prosumenckiej instalacji fotowoltaicznej z magazynem energii i systemem EMS",
+  "supervisor": "dr inż. Dariusz Sajewicz",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+  "rodzaj": "teoretyczno-projektowa",
+  "status": "wolny"
+ },
+ {
+  "type": "added",
+  "ts": "2026-12-11T09:30:10Z",
+  "detected_at": "2026-12-11T09:31:01Z",
+  "key": "1bc9d133a180",
+  "number": 8,
+  "title": "Porównanie dokładności pomiaru natężenia oświetlenia luksomierzami różnych klas przy oświetleniu źródłami LED",
+  "supervisor": "dr hab. inż. Irena Fryc, prof. PB",
+  "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
+  "kierunek": "Elektrotechnika, Elektrotechnika dualna",
+  "rodzaj": "symulacyjno-eksperymentalna",
+  "status": "wolny"
+ },
+ {
+  "type": "added",
+  "ts": "2026-12-11T10:01:07Z",
+  "detected_at": "2026-12-11T10:01:07Z",
+  "key": "8226daf449f9",
+  "number": 9,
+  "title": "Wyznaczanie parametrów kolorymetrycznych LEDów oświetlenia ogólnego",
+  "supervisor": "dr hab. inż. Irena Fryc, prof. PB",
+  "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
+  "kierunek": "Elektrotechnika",
+  "rodzaj": "symulacyjno-eksperymentalna",
+  "status": "wolny"
+ },
+ {
+  "type": "added",
+  "ts": "2026-12-11T10:01:07Z",
+  "detected_at": "2026-12-11T10:01:07Z",
+  "key": "861b09a48aa0",
+  "number": 43,
+  "title": "Projekt i budowa odbiornika wzorca czasu synchronizowanego z sygnałem radiowym DCF77",
+  "supervisor": "dr inż. Mateusz Prorok",
+  "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
+  "kierunek": "Cyfryzacja przemysłu, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
+  "rodzaj": "projektowo-symulacyjno-eksperymentalna",
+  "status": "wolny"
+ },
+ {
+  "type": "added",
+  "ts": "2026-12-11T10:01:07Z",
+  "detected_at": "2026-12-11T10:01:07Z",
+  "key": "b0266e585dd0",
+  "number": 44,
+  "title": "Analiza fluktuacji strumienia świetlnego w tyrystorowym układzie regulacji mocy żarowego źródła światła",
+  "supervisor": "dr inż. Mateusz Prorok",
+  "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
+  "kierunek": "Cyfryzacja przemysłu, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
+  "rodzaj": "projektowo-symulacyjno-eksperymentalna",
+  "status": "wolny"
+ },
+ {
+  "type": "taken",
   "ts": "2026-12-11T11:51:36Z",
   "detected_at": "2026-12-11T12:01:11Z",
   "key": "3e03c58b15ee",

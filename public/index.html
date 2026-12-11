@@ -15,7 +15,7 @@
   <header class="masthead">
     <p class="kicker">Wydział Elektryczny PB · termin złożenia: koniec semestru zimowego 2027/2028</p>
     <h1>Nie każdy musi być <span class="strike">inżynierem</span></h1>
-    <p class="lede">Kronika znikających tematów prac inżynierskich. Notujemy każdy temat, który zmienił status z „wolny” na „zajęty”, żebyś nie musiał odświeżać strony wydziału co pięć minut.</p>
+    <p class="lede">Kronika znikających tematów prac inżynierskich. Notujemy każdy temat, który zmienił status z „wolny” na „zajęty”, i każdy nowy temat na liście, żebyś nie musiał odświeżać strony wydziału co pięć minut.</p>
   </header>
 
   <section class="hero" aria-live="polite">
@@ -40,9 +40,10 @@
     <div class="card-head row">
       <div>
         <h2>Kronika</h2>
-        <p class="muted">Tematy, które przeszły z „wolny” na „zajęty”, od najnowszych.</p>
+        <p class="muted">Zajęte i nowo dodane tematy, od najnowszych.</p>
       </div>
       <div class="filters">
+        <select id="f-type" aria-label="Rodzaj zdarzenia"><option value="">Wszystkie zdarzenia</option><option value="taken">Zajęte</option><option value="added">Nowe tematy</option></select>
         <select id="f-kier" aria-label="Kierunek"><option value="">Każdy kierunek</option></select>
         <select id="f-dep" aria-label="Katedra"><option value="">Każda katedra</option></select>
       </div>

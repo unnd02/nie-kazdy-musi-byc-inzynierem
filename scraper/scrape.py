@@ -2,7 +2,7 @@
 
 Pobiera listę tematów prac inżynierskich WE PB i zapisuje do public/data/:
   - topics.json  – aktualny stan wszystkich tematów
-  - events.json  – historia zmian statusu wolny → zajęty
+  - events.json  – zdarzenia: zmiana statusu wolny → zajęty ("taken") i nowe tematy ("added")
   - series.json  – liczba wolnych/zajętych tematów w czasie (tylko gdy się zmienia)
 
 Pliki zmieniają się tylko przy realnej zmianie danych, żeby nie generować pustych commitów
@@ -119,6 +119,13 @@ def parse_topic(inner: str, department: str) -> dict:
     }
 
 
+def make_event(kind: str, t: dict, ts: str, detected_at: str) -> dict:
+    """kind: "taken" (wolny → zajęty) albo "added" (nowy temat na liście)."""
+    return {"type": kind, "ts": ts, "detected_at": detected_at, "key": t["key"], "number": t["number"],
+            "title": t["title"], "supervisor": t["supervisor"], "department": t["department"],
+            "kierunek": t["kierunek"], "rodzaj": t["rodzaj"], "status": t["status"]}
+
+
 def load(name: str, default):
     p = DATA / name
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
@@ -168,11 +175,15 @@ def main() -> int:
             when = page_modified
         for t in topics:
             p = prev.get(t["key"])
-            if p and not p["taken"] and t["taken"]:
-                events.append({"ts": when, "detected_at": now, "key": t["key"], "number": t["number"], "title": t["title"],
-                               "supervisor": t["supervisor"], "department": t["department"],
-                               "kierunek": t["kierunek"], "rodzaj": t["rodzaj"], "status": t["status"]})
+            if p is None:
+                kind = "added"
+                print(f"NOWY: {t['number']}. {t['title']} ({t['supervisor']}) [{t['status']}]")
+            elif not p["taken"] and t["taken"]:
+                kind = "taken"
                 print(f"ZAJĘTY: {t['number']}. {t['title']} ({t['supervisor']})")
+            else:
+                continue
+            events.append(make_event(kind, t, when, now))
 
     old_topics = state.get("topics")
     state["topics"] = topics
