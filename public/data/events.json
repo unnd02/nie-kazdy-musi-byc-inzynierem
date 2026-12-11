@@ -250,5 +250,29 @@
   "kierunek": "Elektronika i telekomunikacja",
   "rodzaj": "projektowo-eksperymentalna",
   "status": "temat zajęty"
+ },
+ {
+  "ts": "2026-12-11T09:30:10Z",
+  "detected_at": "2026-12-11T09:31:01Z",
+  "key": "06237596aabf",
+  "number": 7,
+  "title": "Wyznaczanie parametrów kolorymetrycznych i melanopowych światła ekranów urządzeń elektronicznych na podstawie pomiarów spektroradiometrycznych",
+  "supervisor": "dr hab. inż. Irena Fryc, prof. PB",
+  "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
+  "kierunek": "Elektrotechnika",
+  "rodzaj": "symulacyjno-eksperymentalna",
+  "status": "temat zajęty"
+ },
+ {
+  "ts": "2026-12-11T09:30:10Z",
+  "detected_at": "2026-12-11T09:31:01Z",
+  "key": "559b7b9118da",
+  "number": 15,
+  "title": "System pobierania i przetwarzania danych medycznych w klinice neurologii dziecięcej",
+  "supervisor": "dr inż. Grażyna Teresa Gilewska",
+  "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
+  "kierunek": "Elektronika i telekomunikacja",
+  "rodzaj": "projektowo-eksperymentalna",
+  "status": "temat zajęty"
  }
 ]
