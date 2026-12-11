@@ -731,8 +731,8 @@
    "supervisor": "dr inż. Adam Wolniakowski",
    "kierunek": "Cyfryzacja przemysłu",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "4c1349716893",
@@ -2418,5 +2418,5 @@
    "status": "wolny"
   }
  ],
- "updated_at": "2026-12-11T10:01:07Z"
+ "updated_at": "2026-12-11T12:01:11Z"
 }
