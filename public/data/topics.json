@@ -1780,8 +1780,19 @@
    "status": "wolny"
   },
   {
-   "key": "ebd5a45d5fc5",
+   "key": "8226daf449f9",
    "number": 9,
+   "title": "Wyznaczanie parametrów kolorymetrycznych LEDów oświetlenia ogólnego",
+   "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
+   "supervisor": "dr hab. inż. Irena Fryc, prof. PB",
+   "kierunek": "Elektrotechnika",
+   "rodzaj": "symulacyjno-eksperymentalna",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
+   "key": "ebd5a45d5fc5",
+   "number": 10,
    "title": "Porównanie parametrów kolorymetrycznych wyrobów piekarniczych oświetlonych źródłami LED o różnym rozkładzie widmowym",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr hab. inż. Irena Fryc, prof. PB",
@@ -1792,7 +1803,7 @@
   },
   {
    "key": "aa2b1a2c4b38",
-   "number": 10,
+   "number": 11,
    "title": "Wirtualny analizator widma – interfejs programowy do symulacji komputerowej",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Marek Garbaruk",
@@ -1803,7 +1814,7 @@
   },
   {
    "key": "c78be7c23afe",
-   "number": 11,
+   "number": 12,
    "title": "Analiza rozkładów pól w falowodach – interfejs programowy do symulacji komputerowej",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Marek Garbaruk",
@@ -1814,7 +1825,7 @@
   },
   {
    "key": "698e4202f159",
-   "number": 12,
+   "number": 13,
    "title": "Zwielokrotnienie kodowe CDM – interfejs programowy do symulacji komputerowej",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Marek Garbaruk",
@@ -1825,7 +1836,7 @@
   },
   {
    "key": "394fab485eca",
-   "number": 13,
+   "number": 14,
    "title": "Projekt dzielnika mocy Wilkinsona o nierównomiernym podziale mocy",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Marek Garbaruk",
@@ -1836,7 +1847,7 @@
   },
   {
    "key": "d0765d3948f7",
-   "number": 14,
+   "number": 15,
    "title": "Projekt mikropaskowego wielosekcyjnego sprzęgacza zbliżeniowego",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Marek Garbaruk",
@@ -1847,7 +1858,7 @@
   },
   {
    "key": "559b7b9118da",
-   "number": 15,
+   "number": 16,
    "title": "System pobierania i przetwarzania danych medycznych w klinice neurologii dziecięcej",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Grażyna Teresa Gilewska",
@@ -1858,7 +1869,7 @@
   },
   {
    "key": "817cb5e20f2c",
-   "number": 16,
+   "number": 17,
    "title": "Projekt i budowa stanowiska do badania liniowej kurtyny optycznej dla zastosowań w detekcji obecności",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Łukasz Gryko",
@@ -1869,7 +1880,7 @@
   },
   {
    "key": "51503d231a60",
-   "number": 17,
+   "number": 18,
    "title": "Projekt i budowa stanowiska do badania rezystancji termicznej diod LED",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Łukasz Gryko",
@@ -1880,7 +1891,7 @@
   },
   {
    "key": "b37be008be51",
-   "number": 18,
+   "number": 19,
    "title": "Projekt i budowa stanowiska do badania parametrów metrologicznych laserowego czujnika odległości",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Łukasz Gryko",
@@ -1891,7 +1902,7 @@
   },
   {
    "key": "28e286a27e4c",
-   "number": 19,
+   "number": 20,
    "title": "Projekt autonomicznego systemu zasilania fotowoltaicznego stacji pomiarowej do monitorowania parametrów środowiskowych",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Łukasz Gryko",
@@ -1902,7 +1913,7 @@
   },
   {
    "key": "45793cc42b38",
-   "number": 20,
+   "number": 21,
    "title": "Dydaktyczne stanowisko analizy falkowej sygnałów",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr hab. inż. Dariusz Jańczak, prof. PB",
@@ -1913,7 +1924,7 @@
   },
   {
    "key": "72f2f42ef387",
-   "number": 21,
+   "number": 22,
    "title": "Opracowanie systemu redukcji szumu w sygnałach mowy",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr hab. inż. Dariusz Jańczak, prof. PB",
@@ -1924,7 +1935,7 @@
   },
   {
    "key": "2b71df8ed181",
-   "number": 22,
+   "number": 23,
    "title": "Opracowanie systemu rozpoznawania gestów z wykorzystaniem czujnika IMU",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr hab. inż. Dariusz Jańczak, prof. PB",
@@ -1935,7 +1946,7 @@
   },
   {
    "key": "5aa8ee874ec2",
-   "number": 23,
+   "number": 24,
    "title": "Stanowisko do badania profilu domieszkowania preform światłowodowych",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "prof. dr hab. inż. Marcin Kochanowicz",
@@ -1946,7 +1957,7 @@
   },
   {
    "key": "70c340adc909",
-   "number": 24,
+   "number": 25,
    "title": "Stanowisko do badania łączności optycznej w przestrzeni otwartej wewnątrz budynku",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "prof. dr hab. inż. Marcin Kochanowicz",
@@ -1957,7 +1968,7 @@
   },
   {
    "key": "96119148528b",
-   "number": 25,
+   "number": 26,
    "title": "System redundancji komunikacji IoT z automatycznym przełączaniem między LoRa i 5G",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Krzysztof Konopko",
@@ -1968,7 +1979,7 @@
   },
   {
    "key": "8d2ab5479e28",
-   "number": 26,
+   "number": 27,
    "title": "Projekt i realizacja komory do kształtowania mikroklimatu ze zdalnym sterowaniem",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Krzysztof Konopko",
@@ -1979,7 +1990,7 @@
   },
   {
    "key": "cf16eacca84d",
-   "number": 27,
+   "number": 28,
    "title": "Projekt i badania manipulatora do współpracy z oprogramowaniem CAD",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Krzysztof Konopko",
@@ -1990,7 +2001,7 @@
   },
   {
    "key": "a21f312aece9",
-   "number": 28,
+   "number": 29,
    "title": "Projekt i realizacja sieci LPWAN do pomiaru wilgotności gleby",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Krzysztof Konopko",
@@ -2001,7 +2012,7 @@
   },
   {
    "key": "8758876003e0",
-   "number": 29,
+   "number": 30,
    "title": "Projekt i realizacja terminala rejestracji wejść i wyjść z graficznym interfejsem użytkownika",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Krzysztof Konopko",
@@ -2012,7 +2023,7 @@
   },
   {
    "key": "797efce28541",
-   "number": 30,
+   "number": 31,
    "title": "Projekt i realizacja lokalnego asystenta głosowego do zarządzania urządzeniami inteligentnego domu",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Krzysztof Konopko",
@@ -2023,7 +2034,7 @@
   },
   {
    "key": "2323beddeb9e",
-   "number": 31,
+   "number": 32,
    "title": "Projekt i badania systemu wizyjnej identyfikacji szybko poruszających się obiektów z wykorzystaniem modułu OpenMV N6",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Krzysztof Konopko",
@@ -2034,7 +2045,7 @@
   },
   {
    "key": "98fe579a3a32",
-   "number": 32,
+   "number": 33,
    "title": "Opracowanie projektu oraz analiza pracy elektrowni PV oraz wiatrowej w układzie cable pooling",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr hab. inż. Jacek Kusznier, prof. PB",
@@ -2045,7 +2056,7 @@
   },
   {
    "key": "5213e8045b29",
-   "number": 33,
+   "number": 34,
    "title": "Opracowanie projektu elektrowni PV na zadaszeniu peronów dworca PKP",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr hab. inż. Jacek Kusznier, prof. PB",
@@ -2056,7 +2067,7 @@
   },
   {
    "key": "b6e88714b799",
-   "number": 34,
+   "number": 35,
    "title": "Analiza zmian widma emitowanego promieniowania ze światłowodów oświetleniowych w zależności od właściwości widmowych źródła światła i długości toru",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr hab. inż. Jacek Kusznier, prof. PB",
@@ -2067,7 +2078,7 @@
   },
   {
    "key": "5e7949e9a736",
-   "number": 35,
+   "number": 36,
    "title": "Układ automatycznego pozycjonowania sondy do pomiaru przestrzennego rozkładu natężenia pola elektromagnetycznego nad płytką obwodu drukowanego",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr hab. inż. Renata Markowska, prof. PB",
@@ -2078,7 +2089,7 @@
   },
   {
    "key": "2366e973e3ea",
-   "number": 36,
+   "number": 37,
    "title": "Stanowisko dydaktyczne do wspomagania projektowania wielostopniowych układów ograniczających przepięcia",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr hab. inż. Renata Markowska, prof. PB",
@@ -2089,7 +2100,7 @@
   },
   {
    "key": "b2d9312a4517",
-   "number": 37,
+   "number": 38,
    "title": "Stanowisko do pomiaru charakterystyk tłumienności wtrąceniowej elementów i układów do ograniczania przepięć",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr hab. inż. Renata Markowska, prof. PB",
@@ -2100,7 +2111,7 @@
   },
   {
    "key": "ba5af0c4ee5e",
-   "number": 38,
+   "number": 39,
    "title": "Projekt wielowiązkowej, kodowanej bariery optycznej do detekcji przedmiotów nieprzezroczystych",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "prof. dr hab. inż. Piotr Miluski",
@@ -2111,7 +2122,7 @@
   },
   {
    "key": "c60acae04325",
-   "number": 39,
+   "number": 40,
    "title": "Polaryskop do inspekcji naprężeń w preformach światłowodowych",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "prof. dr hab. inż. Piotr Miluski",
@@ -2122,7 +2133,7 @@
   },
   {
    "key": "64568533c3c6",
-   "number": 40,
+   "number": 41,
    "title": "Opracowanie układu do bezkontaktowego monitorowania poziomu cieczy w zbiornikach",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "prof. dr hab. inż. Piotr Miluski",
@@ -2133,7 +2144,7 @@
   },
   {
    "key": "af821555d9fd",
-   "number": 41,
+   "number": 42,
    "title": "Zintegrowany układ cyfrowy do pomiaru pojemności elektrycznej kondensatora",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Mateusz Prorok",
@@ -2143,8 +2154,30 @@
    "status": "wolny"
   },
   {
+   "key": "861b09a48aa0",
+   "number": 43,
+   "title": "Projekt i budowa odbiornika wzorca czasu synchronizowanego z sygnałem radiowym DCF77",
+   "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
+   "supervisor": "dr inż. Mateusz Prorok",
+   "kierunek": "Cyfryzacja przemysłu, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
+   "rodzaj": "projektowo-symulacyjno-eksperymentalna",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
+   "key": "b0266e585dd0",
+   "number": 44,
+   "title": "Analiza fluktuacji strumienia świetlnego w tyrystorowym układzie regulacji mocy żarowego źródła światła",
+   "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
+   "supervisor": "dr inż. Mateusz Prorok",
+   "kierunek": "Cyfryzacja przemysłu, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
+   "rodzaj": "projektowo-symulacyjno-eksperymentalna",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
    "key": "194d3f2ea6d1",
-   "number": 42,
+   "number": 45,
    "title": "Projekt i realizacja wzmacniacza rezonansowego z tranzystorem MOS",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Maciej Sadowski",
@@ -2155,7 +2188,7 @@
   },
   {
    "key": "535bb61387cf",
-   "number": 43,
+   "number": 46,
    "title": "Stanowisko laboratoryjne do badania wzmacniaczy niskoszumnych",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Maciej Sadowski",
@@ -2166,7 +2199,7 @@
   },
   {
    "key": "16847a03ed2c",
-   "number": 44,
+   "number": 47,
    "title": "Stanowisko dydaktyczne do badania mieszaczy",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Maciej Sadowski",
@@ -2177,7 +2210,7 @@
   },
   {
    "key": "9e620d10294a",
-   "number": 45,
+   "number": 48,
    "title": "Stanowisko dydaktyczne do badania filtrów pasmowych",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Maciej Sadowski",
@@ -2188,7 +2221,7 @@
   },
   {
    "key": "1add377af7e0",
-   "number": 46,
+   "number": 49,
    "title": "Konstrukcja i badania eksperymentalne absorpcyjnego filtra mikropaskowego",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Maciej Sadowski",
@@ -2199,7 +2232,7 @@
   },
   {
    "key": "1f17e01f7e63",
-   "number": 47,
+   "number": 50,
    "title": "Realizacja praktyczna układu kondycjonowania niskopoziomowych sygnałów biologicznych",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Maciej Sadowski",
@@ -2210,7 +2243,7 @@
   },
   {
    "key": "8eb86b0e2a06",
-   "number": 48,
+   "number": 51,
    "title": "Opracowanie i porównanie wariantów układu optycznego oprawy LED do oświetlenia drogowego",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Robert Supronowicz",
@@ -2221,7 +2254,7 @@
   },
   {
    "key": "3b118c51a0f2",
-   "number": 49,
+   "number": 52,
    "title": "Projekt i porównanie koncepcji oświetlenia ciągu pieszo-rowerowego oprawami zintegrowanymi z infrastrukturą oraz oprawami parkowymi",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Robert Supronowicz",
@@ -2232,7 +2265,7 @@
   },
   {
    "key": "9ca3ca138e05",
-   "number": 50,
+   "number": 53,
    "title": "Ocena koncepcji oświetlenia sali dydaktycznej pod względem oddziaływania pozawzrokowego na podstawie symulacji spektralnych",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Robert Supronowicz",
@@ -2243,7 +2276,7 @@
   },
   {
    "key": "7f49551bab59",
-   "number": 51,
+   "number": 54,
    "title": "Projekt i budowa układu do pomiaru poziomu wyładowań niezupełnych",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Jarosław Michał Wiater",
@@ -2254,7 +2287,7 @@
   },
   {
    "key": "9d76dff8bd06",
-   "number": 52,
+   "number": 55,
    "title": "Parametryczne modelowanie obudów do urządzeń elektronicznych",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Jarosław Michał Wiater",
@@ -2265,7 +2298,7 @@
   },
   {
    "key": "6ab512735d51",
-   "number": 53,
+   "number": 56,
    "title": "Projekt i wykonanie układu dopasowującego dzielnik pojemnościowy wysokiego napięcia do woltomierza analogowego",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Jarosław Michał Wiater",
@@ -2276,7 +2309,7 @@
   },
   {
    "key": "e3455dc42a9b",
-   "number": 54,
+   "number": 57,
    "title": "Projekt i wykonanie układu do zdalnego pomiaru odległości w układzie probierczym wysokiego napięcia",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Jarosław Michał Wiater",
@@ -2287,7 +2320,7 @@
   },
   {
    "key": "4e78983d0365",
-   "number": 55,
+   "number": 58,
    "title": "Projekt optycznego systemu pozycjonowania oprawy oświetlenia drogowego",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr hab. inż. Maciej Zajkowski, prof. PB",
@@ -2298,7 +2331,7 @@
   },
   {
    "key": "ca7cf49b72f9",
-   "number": 56,
+   "number": 59,
    "title": "Ocena stopnia przenikania promieniowania słonecznego przez moduły fotowoltaiczne",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr hab. inż. Maciej Zajkowski, prof. PB",
@@ -2309,7 +2342,7 @@
   },
   {
    "key": "35a65493c9bb",
-   "number": 57,
+   "number": 60,
    "title": "Projekt i wykonanie dydaktycznego stanowiska do demonstracji i badania transmisji w wybranej technologii Sub-GHz",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Andrzej Zankiewicz",
@@ -2320,7 +2353,7 @@
   },
   {
    "key": "21b60af08153",
-   "number": 58,
+   "number": 61,
    "title": "Zestaw laboratoryjny do demonstracji i badania procesu transmisji danych w sieci 5G",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Andrzej Zankiewicz",
@@ -2331,7 +2364,7 @@
   },
   {
    "key": "f78f13ceedef",
-   "number": 59,
+   "number": 62,
    "title": "Projekt i wykonanie urządzenia do pomiaru parametrów ogniw pierwotnych stosowanych do zasilania modułów IoT",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Andrzej Zankiewicz",
@@ -2342,7 +2375,7 @@
   },
   {
    "key": "b4497c12d022",
-   "number": 60,
+   "number": 63,
    "title": "Projekt i wykonanie modelu systemu lokalizacji w czasie rzeczywistym z wykorzystaniem techniki UWB",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Andrzej Zankiewicz",
@@ -2353,7 +2386,7 @@
   },
   {
    "key": "3a16cbd33dd2",
-   "number": 61,
+   "number": 64,
    "title": "Serwer czasu do sieci LAN bazujący na sygnale PCSK225 nadawanym w usłudze GUM e-Czas Radio",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Andrzej Zankiewicz",
@@ -2364,7 +2397,7 @@
   },
   {
    "key": "7986ab967bfd",
-   "number": 62,
+   "number": 65,
    "title": "Laboratoryjny model komunikacji w technice OFDM bazujący na modułach SDR",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Andrzej Zankiewicz",
@@ -2375,7 +2408,7 @@
   },
   {
    "key": "fb652b6fb8ef",
-   "number": 63,
+   "number": 66,
    "title": "Zestaw laboratoryjny do badania modulacji QAM",
    "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
    "supervisor": "dr inż. Andrzej Zankiewicz",
@@ -2385,5 +2418,5 @@
    "status": "wolny"
   }
  ],
- "updated_at": "2026-12-11T09:31:01Z"
+ "updated_at": "2026-12-11T10:01:07Z"
 }
