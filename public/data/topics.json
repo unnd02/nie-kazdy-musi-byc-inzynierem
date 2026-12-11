@@ -724,6 +724,17 @@
    "status": "temat zajęty"
   },
   {
+   "key": "3e03c58b15ee",
+   "number": 61,
+   "title": "Projekt i wykonanie prototypu efektora końcowego dla robota mobilnego",
+   "department": "Katedra Automatyki i Robotyki",
+   "supervisor": "dr inż. Adam Wolniakowski",
+   "kierunek": "Cyfryzacja przemysłu",
+   "rodzaj": "projektowo-eksperymentalna",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
    "key": "4c1349716893",
    "number": 1,
    "title": "Wizualizacja zmiennych i zdalne sterowanie automatycznym układem napędowym z silnikami indukcyjnymi",
@@ -1120,8 +1131,19 @@
    "status": "temat zajęty"
   },
   {
-   "key": "68290a4a69c3",
+   "key": "a015cd558685",
    "number": 37,
+   "title": "Projekt i wykonanie rozbudowy instalacji PV z falownikiem hybrydowym i magazynem energii",
+   "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+   "supervisor": "dr inż. Adam Kuźma",
+   "kierunek": "Elektrotechnika",
+   "rodzaj": "",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
+   "key": "68290a4a69c3",
+   "number": 38,
    "title": "Analiza sterowanego ładowania pojazdu elektrycznego w budynku z instalacją fotowoltaiczną w warunkach ograniczeń oddawania energii do sieci i cen dynamicznych",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Helena Rusak",
@@ -1132,7 +1154,7 @@
   },
   {
    "key": "28eff959dd24",
-   "number": 38,
+   "number": 39,
    "title": "Analiza bilansu energetycznego i koncepcja autonomicznego systemu zasilania sezonowej osady glampingowej z wykorzystaniem instalacji fotowoltaicznej i magazynu energii",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Helena Rusak",
@@ -1143,7 +1165,7 @@
   },
   {
    "key": "99443043e11e",
-   "number": 39,
+   "number": 40,
    "title": "Analiza pracy i dobór instalacji odnawialnych źródeł energii oraz magazynu energii dla budynku jednorodzinnego na podstawie danych eksploatacyjnych",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Helena Rusak",
@@ -1154,7 +1176,7 @@
   },
   {
    "key": "c91752267d6d",
-   "number": 40,
+   "number": 41,
    "title": "Dobór instalacji fotowoltaicznej z magazynem energii do zasilania obiektu handlowego i stacji ładowania pojazdów elektrycznych",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Helena Rusak",
@@ -1165,7 +1187,7 @@
   },
   {
    "key": "6414f703f3ac",
-   "number": 41,
+   "number": 42,
    "title": "Wpływ konfiguracji technicznej farmy fotowoltaicznej na uzysk energii i opłacalność inwestycji",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Helena Rusak",
@@ -1176,7 +1198,7 @@
   },
   {
    "key": "c0a0a2a7f4b9",
-   "number": 42,
+   "number": 43,
    "title": "Projekt i wykonanie stanowiska laboratoryjnego do badania autonomicznego sterownika polowego",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Dariusz Sajewicz",
@@ -1187,7 +1209,7 @@
   },
   {
    "key": "412964d7d29f",
-   "number": 43,
+   "number": 44,
    "title": "Projekt i wykonanie stanowiska laboratoryjnego do badania cyfrowego przekaźnika kierunkowego",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Dariusz Sajewicz",
@@ -1198,7 +1220,7 @@
   },
   {
    "key": "101c1ed96c5a",
-   "number": 44,
+   "number": 45,
    "title": "Analiza niezawodności zasilania i koordynacji zabezpieczeń w salach medycznych grupy 2 na podstawie koncepcyjnego projektu instalacji elektrycznej budynku na potrzeby służby zdrowia",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Dariusz Sajewicz",
@@ -1209,7 +1231,7 @@
   },
   {
    "key": "f1ef3415706d",
-   "number": 45,
+   "number": 46,
    "title": "Analiza skuteczności lokalizacji miejsc zwarć w liniach napowietrznych SN na podstawie danych z cyfrowych rejestratorów zakłóceń",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Dariusz Sajewicz",
@@ -1220,7 +1242,7 @@
   },
   {
    "key": "8b9447c3b4dc",
-   "number": 46,
+   "number": 47,
    "title": "Analiza techniczno-ekonomiczna systemu zarządzania energią w budynku mieszkalnym wyposażonym w instalację PV z magazynem energii oraz stację ładowania pojazdu elektrycznego",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Dariusz Sajewicz",
@@ -1231,7 +1253,7 @@
   },
   {
    "key": "27db65313075",
-   "number": 47,
+   "number": 48,
    "title": "Projekt i modernizacja stanowiska laboratoryjnego do badania silnika asynchronicznego średniego napięcia",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Dariusz Sajewicz",
@@ -1242,7 +1264,7 @@
   },
   {
    "key": "c6a456913ac8",
-   "number": 48,
+   "number": 49,
    "title": "Projekt koncepcyjny i modernizacja stanowiska laboratoryjnego do badania automatyki samoczynnego częstotliwościowego odciążania",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Dariusz Sajewicz",
@@ -1253,7 +1275,7 @@
   },
   {
    "key": "fa74cbfd4a1e",
-   "number": 49,
+   "number": 50,
    "title": "Współpraca przekształtnika DC/DC z PV i magazynem energii",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "prof. dr hab. inż. Andrzej Sikorski",
@@ -1264,7 +1286,7 @@
   },
   {
    "key": "7291076d9ad6",
-   "number": 50,
+   "number": 51,
    "title": "Modernizacja stanowiska laboratoryjnego do badania spadków napięć w instalacjach elektrycznych",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Zbigniew Skibko, prof. PB",
@@ -1275,7 +1297,7 @@
   },
   {
    "key": "339c5f3acbb6",
-   "number": 51,
+   "number": 52,
    "title": "Modernizacja oświetlenia ulicznego w wybranej gminie wiejskiej",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Zbigniew Skibko, prof. PB",
@@ -1286,7 +1308,7 @@
   },
   {
    "key": "5958583cf4ec",
-   "number": 52,
+   "number": 53,
    "title": "Modernizacja stanowiska laboratoryjnego do badania skuteczności ochrony przeciwporażeniowej poprzez samoczynne wyłączenie zasilania",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Zbigniew Skibko, prof. PB",
@@ -1297,7 +1319,7 @@
   },
   {
    "key": "e1ddce3031b4",
-   "number": 53,
+   "number": 54,
    "title": "Modernizacja stanowiska laboratoryjnego do badania wyłączników różnicowoprądowych",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Zbigniew Skibko, prof. PB",
@@ -1308,7 +1330,7 @@
   },
   {
    "key": "c5ec4bd6cd21",
-   "number": 54,
+   "number": 55,
    "title": "Optymalizacja autokonsumpcji energii z instalacji fotowoltaicznej poprzez automatyczne sterowanie przepływami mocy",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Zbigniew Skibko, prof. PB",
@@ -1319,7 +1341,7 @@
   },
   {
    "key": "90883eeeba02",
-   "number": 55,
+   "number": 56,
    "title": "Optymalizacja przepływów mocy biernej na podstawie rzeczywistych danych pomiarowych z liczników energii elektrycznej",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Zbigniew Skibko, prof. PB",
@@ -1330,7 +1352,7 @@
   },
   {
    "key": "3d8abbb73eec",
-   "number": 56,
+   "number": 57,
    "title": "Modernizacja stanowiska laboratoryjnego orzeznaczonego do badania zintegrowanego przekaźnika zabezpieczeniowo-sterującego pracującego w miejscu przyłączenia OZE",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Robert Adam Sobolewski",
@@ -1341,7 +1363,7 @@
   },
   {
    "key": "c845a8e1d16f",
-   "number": 57,
+   "number": 58,
    "title": "Modelowanie funkcjonowania zabezpieczeń elektroenergetycznych odległościowych z wykorzystaniem specjalistycznego oprogramowania komputerowego",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Robert Adam Sobolewski",
@@ -1352,7 +1374,7 @@
   },
   {
    "key": "4ff7fdbcceeb",
-   "number": 58,
+   "number": 59,
    "title": "Modelowanie niezawodności instalacji elektrycznych prosumenckich z wykorzystaniem specjalistycznego oprogramowania komputerowego",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Robert Adam Sobolewski",
@@ -1363,7 +1385,7 @@
   },
   {
    "key": "ac31b3645c13",
-   "number": 59,
+   "number": 60,
    "title": "Opracowanie instalacji elektrycznej i odgromowej parkingu zewnętrznego wraz z punktami ładowania samochodów elektrycznych obsługującego sklep wielkopowierzchniowy",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Zbigniew Sołjan",
@@ -1374,7 +1396,7 @@
   },
   {
    "key": "4d0e78b48a87",
-   "number": 60,
+   "number": 61,
    "title": "Dobór rozwiązań instalacji elektrycznej w wybranym obiekcie zabytkowym z uwzględnieniem wymagań konserwatorskich",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Zbigniew Sołjan",
@@ -1385,7 +1407,7 @@
   },
   {
    "key": "55160b274fa2",
-   "number": 61,
+   "number": 62,
    "title": "Optymalizacja autokonsumpcji energii elektrycznej w budynku jednorodzinnym współpracującym z OZE i magazynem energii",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Zbigniew Sołjan",
@@ -1396,7 +1418,7 @@
   },
   {
    "key": "b0452ff96185",
-   "number": 62,
+   "number": 63,
    "title": "Instalacja elektryczna budynku biurowego z systemem peak shaving i mikrosiecią PV-BESS w aspekcie certyfikacji LEED/BREEAM",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Zbigniew Sołjan",
@@ -1407,7 +1429,7 @@
   },
   {
    "key": "b0bb97607f79",
-   "number": 63,
+   "number": 64,
    "title": "Regulacja napięcia w sieci elektroenergetycznej poprzez zmianę jej impedancji z zastosowaniem kondensatorów",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Zbigniew Sołjan",
@@ -1418,7 +1440,7 @@
   },
   {
    "key": "bd91c19d7419",
-   "number": 64,
+   "number": 65,
    "title": "Wpływ uwzględnienia reaktancji przewodów na wyniki modelowania linii niskiego napięcia w środowisku MATLAB",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Zbigniew Sołjan",
@@ -1429,7 +1451,7 @@
   },
   {
    "key": "b2a7ce5ff4d0",
-   "number": 65,
+   "number": 66,
    "title": "Infrastruktura ładowania pojazdów elektrycznych z dynamicznym zarządzaniem mocą w wybranym obiekcie",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Zbigniew Sołjan",
@@ -1440,7 +1462,7 @@
   },
   {
    "key": "64639577b677",
-   "number": 66,
+   "number": 67,
    "title": "Infrastruktura ładowania pojazdów elektrycznych w technologii V2G w wybranym obiekcie",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Zbigniew Sołjan",
@@ -1451,7 +1473,7 @@
   },
   {
    "key": "154a75b475a5",
-   "number": 67,
+   "number": 68,
    "title": "Wpływ magazynu energii, instalacji fotowoltaicznej i pompy ciepła na parametry sieci elektroenergetycznej w okresie zimowym",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Zbigniew Sołjan",
@@ -1462,7 +1484,7 @@
   },
   {
    "key": "9e8caa0cfbf3",
-   "number": 68,
+   "number": 69,
    "title": "Analiza efektywności bezstykowego transferu energii w izolowanych termicznie nadprzewodzących i przewodzących liniach zasilających",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Adam Steckiewicz",
@@ -1473,7 +1495,7 @@
   },
   {
    "key": "6cadae5f743c",
-   "number": 69,
+   "number": 70,
    "title": "Analiza techniczno-ekonomiczna doboru i lokalizacji dławików kompensacyjnych w układzie kablowej sieci SN i elektrowni fotowoltaicznej",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Adam Steckiewicz",
@@ -1484,7 +1506,7 @@
   },
   {
    "key": "e108163d9b58",
-   "number": 70,
+   "number": 71,
    "title": "Uniwersalny moduł pomiaru prądu rozszerzający funkcje multimetrów cyfrowych",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Adam Steckiewicz",
@@ -1495,7 +1517,7 @@
   },
   {
    "key": "960d6d20cf1d",
-   "number": 71,
+   "number": 72,
    "title": "Opracowanie stanowiska laboratoryjnego do badania czujnika indukcyjnego przemieszczeń liniowych",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1506,7 +1528,7 @@
   },
   {
    "key": "802b2caba33a",
-   "number": 72,
+   "number": 73,
    "title": "Opracowanie generatora funkcyjnego z wyjściem mocy",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1517,7 +1539,7 @@
   },
   {
    "key": "8b7efa0851d7",
-   "number": 73,
+   "number": 74,
    "title": "Opracowanie rozproszonego systemu pomiarowego opartego na komunikacji bezprzewodowej",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1528,7 +1550,7 @@
   },
   {
    "key": "4314a01a1ec6",
-   "number": 74,
+   "number": 75,
    "title": "Opracowanie modelu wielokanałowej karty pomiarowej",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1539,7 +1561,7 @@
   },
   {
    "key": "9fe995d92ce9",
-   "number": 75,
+   "number": 76,
    "title": "Opracowanie modelu pieca kalibracyjnego do badania czujników temperatury",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1550,7 +1572,7 @@
   },
   {
    "key": "7ba890686c71",
-   "number": 76,
+   "number": 77,
    "title": "Modernizacja stanowiska laboratoryjnego do pomiaru drgań",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1561,7 +1583,7 @@
   },
   {
    "key": "dce461b2688d",
-   "number": 77,
+   "number": 78,
    "title": "Klasyfikacja dźwięków otoczenia z wykorzystaniem TinyML",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1572,7 +1594,7 @@
   },
   {
    "key": "41786624319a",
-   "number": 78,
+   "number": 79,
    "title": "Wykrywanie anomalii w pracy wentylatora z wykorzystaniem TinyML",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1583,7 +1605,7 @@
   },
   {
    "key": "c61bf5c300e6",
-   "number": 79,
+   "number": 80,
    "title": "Projekt i wykonanie stanowiska do badania czujników pola magnetycznego z wykorzystaniem cewek Helmholtza",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1594,7 +1616,7 @@
   },
   {
    "key": "5e2d8b67ecec",
-   "number": 80,
+   "number": 81,
    "title": "Opracowanie systemu wykrywania obecności osób z wykorzystaniem radaru mmWave",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1605,7 +1627,7 @@
   },
   {
    "key": "80968e949960",
-   "number": 81,
+   "number": 82,
    "title": "Opracowanie bezprzewodowej sieci czujników do monitorowania warunków środowiskowych",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1616,7 +1638,7 @@
   },
   {
    "key": "295b9f94d891",
-   "number": 82,
+   "number": 83,
    "title": "Analiza rozkładu temperatury w stanie nieustalonym w przewodzie sieci trakcyjnej ze zmiennym współczynnikiem przejmowania ciepła",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Marek Zaręba",
@@ -1627,7 +1649,7 @@
   },
   {
    "key": "5e3076c4a9af",
-   "number": 83,
+   "number": 84,
    "title": "Analiza rozkładu temperatury w stanie nieustalonym w przewodzie sieci trakcyjnej z uwzględnieniem zmiennego przekroju przewodu",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Marek Zaręba",
@@ -2319,5 +2341,5 @@
    "status": "wolny"
   }
  ],
- "updated_at": "2026-12-09T13:31:00Z"
+ "updated_at": "2026-12-11T07:45:45Z"
 }
