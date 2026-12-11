@@ -57,7 +57,7 @@ h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 6.4vw, 
 .hero-lbl { font-size: 20px; margin: 0 0 4px; }
 .hero-quip { margin: 0; color: var(--red); font-style: italic; font-family: var(--serif); font-size: 18px; }
 
-.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 20px; }
 .tile { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
 .tile b { display: block; font-size: 26px; font-variant-numeric: tabular-nums; font-weight: 600; }
 .tile span { font-size: 13px; color: var(--ink-2); }
@@ -68,7 +68,10 @@ h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(34px, 6.4vw, 
 .card-head.row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: flex-end; }
 h2 { font-family: var(--serif); font-size: 23px; font-weight: 600; margin: 0 0 2px; }
 h2.inline { display: inline; }
-.filters { display: flex; gap: 8px; flex-wrap: wrap; }
+/* stałe szerokości: wybór opcji z dłuższą nazwą nie przesuwa pozostałych pól */
+.filters { display: grid; grid-template-columns: 170px 200px 240px; gap: 8px; }
+.filters select { width: 100%; max-width: none; text-overflow: ellipsis; }
+@media (max-width: 760px) { .filters { grid-template-columns: 1fr; width: 100%; } }
 select { font: inherit; font-size: 14px; padding: 6px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); max-width: 260px; }
 
 /* wykres */

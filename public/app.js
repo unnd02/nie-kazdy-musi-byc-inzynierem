@@ -8,7 +8,6 @@ const fmt = (opts) => new Intl.DateTimeFormat("pl-PL", { timeZone: TZ, ...opts }
 const fDay = fmt({ weekday: "long", day: "numeric", month: "long" });
 const fDate = fmt({ day: "numeric", month: "long", year: "numeric" });
 const fTime = fmt({ hour: "2-digit", minute: "2-digit" });
-const fShort = fmt({ day: "numeric", month: "short" });
 const fFull = fmt({ day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
 const dayKey = (d) => fmt({ year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
 const plural = (n, one, few, many) => {
@@ -92,26 +91,11 @@ async function getJSON(name) {
   const last24 = takenEv.filter((e) => now - e.d < D).length;
   const last7 = takenEv.filter((e) => now - e.d < 7 * D).length;
   const added7 = addedEv.filter((e) => now - e.d < 7 * D).length;
-  const spanDays = Math.min(7, (now - since) / D);
-  const rateWindow = takenEv.filter((e) => now - e.d < 7 * D);
-  let forecast, forecastLbl;
-  if (free === 0) {
-    forecast = "—"; forecastLbl = "wolnych tematów już nie ma";
-  } else if (rateWindow.length >= 3 && spanDays >= 1) {
-    const perDay = rateWindow.length / spanDays;
-    const end = new Date(now.getTime() + (free / perDay) * D);
-    forecast = fShort.format(end);
-    forecastLbl = `ostatni wolny temat zniknie mniej więcej wtedy, jeśli tempo się utrzyma (${perDay.toFixed(1).replace(".", ",")} dziennie)`;
-  } else {
-    forecast = "?";
-    forecastLbl = "kiedy skończą się wolne tematy. Za mało danych, żeby wróżyć.";
-  }
   const tiles = [
     [last24, `${plural(last24, "temat zajęty", "tematy zajęte", "tematów zajętych")} w ciągu ostatniej doby`],
     [last7, `${plural(last7, "temat zajęty", "tematy zajęte", "tematów zajętych")} w ciągu ostatnich 7 dni`],
     [added7, `${plural(added7, "nowy temat", "nowe tematy", "nowych tematów")} w ciągu ostatnich 7 dni`],
     [takenEv.length, `${plural(takenEv.length, "temat zajęty", "tematy zajęte", "tematów zajętych")} od ${fDate.format(since)}, kiedy zaczęliśmy liczyć`],
-    [forecast, forecastLbl],
   ];
   $("#tiles").innerHTML = tiles.map(([v, l]) => `<div class="tile"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("");
 
@@ -176,7 +160,13 @@ async function getJSON(name) {
     const more = $("#more");
     if (more) more.onclick = () => { limit += 60; renderFeed(); };
   }
-  $("#f-kier").onchange = $("#f-dep").onchange = $("#f-type").onchange = () => { limit = 40; renderFeed(); };
+  // Po zmianie filtra lista może się skrócić; bez minimalnej wysokości przeglądarka podciągnęłaby
+  // przewiniętą stronę do góry i pola filtrów „skakałyby”.
+  $("#f-kier").onchange = $("#f-dep").onchange = $("#f-type").onchange = () => {
+    $("#feed").style.minHeight = `${window.innerHeight}px`;
+    limit = 40;
+    renderFeed();
+  };
   renderFeed();
 
   // ---------- kierunki ----------
