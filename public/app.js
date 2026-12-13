@@ -180,13 +180,84 @@ async function getJSON(name) {
   }
   const kRows = Object.entries(stats).sort((a, b) => b[1].free - a[1].free || a[0].localeCompare(b[0], "pl"));
   $("#kier").innerHTML = `<thead><tr><th>Kierunek</th><th></th><th style="text-align:right">Wolne</th></tr></thead><tbody>` +
-    kRows.map(([k, s]) => `<tr><td>${esc(k)}</td><td><div class="bar" title="${s.free} z ${s.total} wolnych"><i style="width:${(s.total ? (100 * s.free) / s.total : 0).toFixed(1)}%"></i></div></td>
+    kRows.map(([k, s]) => `<tr><td><a href="#tematy/${encodeURIComponent(k)}" title="Zobacz tematy tego kierunku">${esc(k)}</a></td><td><div class="bar" title="${s.free} z ${s.total} wolnych"><i style="width:${(s.total ? (100 * s.free) / s.total : 0).toFixed(1)}%"></i></div></td>
       <td class="n ${s.free === 0 ? "zero" : ""}">${s.free} / ${s.total}</td></tr>`).join("") + `</tbody>`;
 
   // ---------- zajęte przed obserwacją ----------
   const before = (state.taken_before_tracking || []).map((k) => byKey[k]).filter(Boolean).sort((a, b) => (a.number ?? 0) - (b.number ?? 0));
   $("#before-count").textContent = `(${before.length})`;
   $("#before").innerHTML = before.map((t) => `<li>${t.number != null ? esc(t.number) + ". " : ""}<s>${esc(t.title)}</s><br><small>${esc(t.supervisor)}</small></li>`).join("");
+
+  // ---------- zakładka: tematy wg kierunku ----------
+  const NO_KIER = "(kierunek nie podany)";
+  const kierList = Object.keys(stats).sort((a, b) => (a === NO_KIER) - (b === NO_KIER) || a.localeCompare(b, "pl"));
+  const fillKierSelect = () => {
+    $("#k-kier").innerHTML = kierList.map((k) => `<option value="${esc(k)}">${esc(k)} (${stats[k].free} ${plural(stats[k].free, "wolny", "wolne", "wolnych")})</option>`).join("");
+  };
+  fillKierSelect();
+  const addedAt = {};
+  for (const e of addedEv) if (!addedAt[e.key] || e.d > addedAt[e.key]) addedAt[e.key] = e.d;
+  const inKier = (t, k) => (k === NO_KIER ? kierOf(t).length === 0 : kierOf(t).includes(k));
+
+  function renderKier() {
+    const k = $("#k-kier").value, st = $("#k-status").value, q = $("#k-q").value.trim().toLowerCase();
+    const all = topics.filter((t) => inKier(t, k));
+    const freeN = all.filter((t) => !t.taken).length;
+    const rows = all.filter((t) => (st === "all" || (st === "free") === !t.taken) &&
+      (!q || [t.title, t.supervisor, t.rodzaj].join(" ").toLowerCase().includes(q)));
+    $("#k-sum").innerHTML = `<b>${freeN}</b> ${plural(freeN, "wolny temat", "wolne tematy", "wolnych tematów")} z ${all.length} na kierunku <b>${esc(k)}</b>. <span class="kquip">${esc(heroQuip(freeN, all.length))}</span>`;
+    if (!rows.length) {
+      const msg = q ? "Nic nie pasuje do wyszukiwania."
+        : st === "free" ? "Na tym kierunku nie ma już wolnych tematów. Nie każdy musi być inżynierem."
+        : st === "taken" ? "Na tym kierunku nikt jeszcze niczego nie zajął." : "Brak tematów.";
+      $("#k-list").innerHTML = `<div class="empty">${esc(msg)}</div>`;
+      return;
+    }
+    let html = "";
+    for (const dep of allDep) {
+      const inDep = rows.filter((t) => t.department === dep).sort((a, b) => (a.number ?? 0) - (b.number ?? 0));
+      if (!inDep.length) continue;
+      html += `<div class="day">${esc(depName(dep))}<small>${inDep.length}</small></div><ul class="klist">`;
+      for (const t of inDep) {
+        const others = kierOf(t).filter((x) => x !== k);
+        const isNew = addedAt[t.key] && now - addedAt[t.key] < 7 * D;
+        const pills = (t.taken ? `<span class="pill gone">zajęty</span>` : "") + (isNew ? `<span class="pill new">nowy</span>` : "");
+        const meta = [t.supervisor, t.rodzaj || null, others.length ? `także: ${others.join(", ")}` : null].filter(Boolean).map(esc).join(" · ");
+        html += `<li class="${t.taken ? "taken" : ""}"><span class="kn">${t.number != null ? esc(t.number) + "." : ""}</span>
+          <div><div class="t">${t.taken ? `<s>${esc(t.title)}</s>` : esc(t.title)} ${pills}</div><div class="m">${meta}</div></div></li>`;
+      }
+      html += `</ul>`;
+    }
+    $("#k-list").innerHTML = html;
+  }
+
+  // routing: #tematy/<kierunek> pokazuje zakładkę kierunków, wszystko inne – kronikę
+  function route() {
+    const m = location.hash.match(/^#tematy(?:\/(.*))?$/);
+    const showKier = !!m;
+    $("#view-kronika").hidden = showKier;
+    $("#view-kier").hidden = !showKier;
+    $("#tab-kronika").toggleAttribute("aria-current", !showKier);
+    $("#tab-kier").toggleAttribute("aria-current", showKier);
+    if (showKier) {
+      let k = m[1] ? decodeURIComponent(m[1]) : localStorage.getItem("kierunek");
+      if (!kierList.includes(k)) k = kierList[0];
+      $("#k-kier").value = k;
+      renderKier();
+    } else {
+      drawChart(series, since, now); // wykres rysowany w ukrytym widoku miałby złą szerokość
+    }
+  }
+  $("#k-kier").onchange = () => {
+    const k = $("#k-kier").value;
+    try { localStorage.setItem("kierunek", k); } catch { /* tryb prywatny */ }
+    history.replaceState(null, "", `#tematy/${encodeURIComponent(k)}`);
+    $("#k-list").style.minHeight = `${window.innerHeight}px`;
+    renderKier();
+  };
+  $("#k-status").onchange = $("#k-q").oninput = () => { $("#k-list").style.minHeight = `${window.innerHeight}px`; renderKier(); };
+  window.addEventListener("hashchange", () => { route(); window.scrollTo(0, 0); });
+  route();
 })();
 
 // ---------- wykres schodkowy: wolne tematy w czasie ----------

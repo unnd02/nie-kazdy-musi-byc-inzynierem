@@ -18,6 +18,12 @@
     <p class="lede">Kronika znikających tematów prac inżynierskich. Notujemy każdy temat, który zmienił status z „wolny” na „zajęty”, i każdy nowy temat na liście, żebyś nie musiał odświeżać strony wydziału co pięć minut.</p>
   </header>
 
+  <nav class="tabs" aria-label="Widoki">
+    <a href="#" id="tab-kronika" class="tab" aria-current="page">Kronika</a>
+    <a href="#tematy" id="tab-kier" class="tab">Tematy wg kierunku</a>
+  </nav>
+
+  <main id="view-kronika">
   <section class="hero" aria-live="polite">
     <div class="hero-num"><span id="free">–</span><span class="of">/ <span id="total">–</span></span></div>
     <div class="hero-txt">
@@ -66,6 +72,27 @@
       <ol class="before" id="before"></ol>
     </details>
   </section>
+  </main>
+
+  <main id="view-kier" hidden>
+    <section class="card">
+      <div class="card-head">
+        <h2>Tematy dla kierunku</h2>
+        <p class="muted">Temat może być przypisany do kilku kierunków naraz. Pełne opisy tematów są na <a href="https://we.pb.edu.pl/studenci/organizacja-toku-studiow/prace-i-egzaminy-dyplomowe/tematy-prac-inzynierskich-termin-zlozenia-pracy-koniec-semestru-zimowego-2027-2028/" target="_blank" rel="noopener">stronie wydziału</a>.</p>
+      </div>
+      <div class="kfilters">
+        <select id="k-kier" aria-label="Kierunek"></select>
+        <select id="k-status" aria-label="Status">
+          <option value="free">Tylko wolne</option>
+          <option value="all">Wszystkie</option>
+          <option value="taken">Tylko zajęte</option>
+        </select>
+        <input type="search" id="k-q" placeholder="Szukaj w tytułach, opiekunach…" aria-label="Szukaj">
+      </div>
+      <p class="ksum" id="k-sum"></p>
+      <div id="k-list"></div>
+    </section>
+  </main>
 
   <footer>
     <p>Dane: <a id="src" href="#" target="_blank" rel="noopener">oficjalna lista tematów WE PB</a>, sprawdzana automatycznie co ok. 15 minut, więc godziny są przybliżone. Ostatnia zmiana danych: <span id="updated">–</span>.</p>
