@@ -104,8 +104,8 @@
    "supervisor": "dr hab. Maciej Ciężkowski",
    "kierunek": "Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "78897d56208e",
@@ -192,8 +192,8 @@
    "supervisor": "dr inż. Lech Jarosław Grodzki",
    "kierunek": "Elektrotechnika",
    "rodzaj": "projektowa",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "2607730479ca",
@@ -625,8 +625,19 @@
    "status": "temat zajęty"
   },
   {
-   "key": "daf745a2dee1",
+   "key": "432e3d2c54f5",
    "number": 52,
+   "title": "Badanie efektywności systemów transportu międzyoperacyjnego w fabryce cyfrowej",
+   "department": "Katedra Automatyki i Robotyki",
+   "supervisor": "dr inż. Roman Trochimczuk",
+   "kierunek": "Cyfryzacja przemysłu",
+   "rodzaj": "teoretyczno-projektowo-symulacyjno-eksperymentalna",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
+   "key": "daf745a2dee1",
+   "number": 53,
    "title": "Integracja systemów pokładowych oraz architektura zasilania i transmisji danych w oparciu o dwie magistrale CAN w monolitycznej wiązce pojazdu wyścigowego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Wojciech Wojtkowski",
@@ -637,18 +648,18 @@
   },
   {
    "key": "5277016637fc",
-   "number": 53,
+   "number": 54,
    "title": "Projekt i budowa dwukołowego robota samobalansującego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Wojciech Wojtkowski",
    "kierunek": "Cyfryzacja przemysłu, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "9f0649eae8eb",
-   "number": 54,
+   "number": 55,
    "title": "Opracowanie zestawu laboratoryjnego do szybkiego prototypowania systemów bazujących na mikrokontrolerach z rodziny AVR",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Wojciech Wojtkowski",
@@ -659,7 +670,7 @@
   },
   {
    "key": "bd602e8af56a",
-   "number": 55,
+   "number": 56,
    "title": "Opracowanie metody automatycznej kalibracji narzędzia chirurgicznego w systemie robotycznej chirurgii laparoskopowej",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -670,7 +681,7 @@
   },
   {
    "key": "d42fa634dfa5",
-   "number": 56,
+   "number": 57,
    "title": "Wykorzystanie algorytmów uczenia przez wzmocnienie do opracowania metody sterowania statku kosmicznego z napędem o wysokim impulsie właściwym w manewrach transferu orbitalnego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -681,7 +692,7 @@
   },
   {
    "key": "77d24b56e69f",
-   "number": 57,
+   "number": 58,
    "title": "Opracowanie i budowa prototypu robota do sterowania giętkim endoskopem",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -692,7 +703,7 @@
   },
   {
    "key": "30ad45d5c1d2",
-   "number": 58,
+   "number": 59,
    "title": "Opracowanie i budowa prototypu czujnika dotykowego do zastosowań w robotyce",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -703,7 +714,7 @@
   },
   {
    "key": "6f004be5b47d",
-   "number": 59,
+   "number": 60,
    "title": "Optymalizacja trajektorii robota współpracującego z wykorzystaniem uczenia przez wzmocnienie w zadaniu pisania",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -714,7 +725,7 @@
   },
   {
    "key": "0d356504ecf3",
-   "number": 60,
+   "number": 61,
    "title": "Sterowanie robota autonomicznego za pomocą gestów z wykorzystaniem systemu wizyjnego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -725,7 +736,7 @@
   },
   {
    "key": "3e03c58b15ee",
-   "number": 61,
+   "number": 62,
    "title": "Projekt i wykonanie prototypu efektora końcowego dla robota mobilnego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -940,8 +951,8 @@
    "supervisor": "dr hab. inż. Michał Harasimczuk",
    "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
    "rodzaj": "projektowa",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "3275c2afba34",
@@ -1109,9 +1120,9 @@
    "status": "wolny"
   },
   {
-   "key": "1c2cd540d5b1",
+   "key": "96a5bbc2e458",
    "number": 35,
-   "title": "Projekt i budowa konsoli operatora oraz układów pomiarowych do stanowiska laboratoryjnego z procesorem SHARC",
+   "title": "Projekt i wykonanie konsoli operatora oraz układów pomiarowych do stanowiska laboratoryjnego z procesorem SHARC",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr inż. Marek Tomasz Korzeniewski",
    "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
@@ -1160,8 +1171,8 @@
    "supervisor": "dr inż. Adam Kuźma",
    "kierunek": "Elektrotechnika",
    "rodzaj": "",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "68290a4a69c3",
@@ -1171,8 +1182,8 @@
    "supervisor": "dr inż. Helena Rusak",
    "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
    "rodzaj": "symulacyjna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "28eff959dd24",
@@ -1204,8 +1215,8 @@
    "supervisor": "dr inż. Helena Rusak",
    "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
    "rodzaj": "projektowa",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "6414f703f3ac",
@@ -1270,8 +1281,8 @@
    "supervisor": "dr inż. Dariusz Sajewicz",
    "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
    "rodzaj": "teoretyczno-projektowa",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "27db65313075",
@@ -1325,8 +1336,8 @@
    "supervisor": "dr hab. inż. Zbigniew Skibko, prof. PB",
    "kierunek": "Elektrotechnika",
    "rodzaj": "eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "339c5f3acbb6",
@@ -1336,8 +1347,8 @@
    "supervisor": "dr hab. inż. Zbigniew Skibko, prof. PB",
    "kierunek": "Elektrotechnika, Elektrotechnika dualna",
    "rodzaj": "teoretyczno-projektowo-symulacyjna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "5958583cf4ec",
@@ -1358,8 +1369,8 @@
    "supervisor": "dr hab. inż. Zbigniew Skibko, prof. PB",
    "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
    "rodzaj": "teoretyczno-projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "c5ec4bd6cd21",
@@ -1622,8 +1633,8 @@
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
    "kierunek": "Cyfryzacja przemysłu, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "41786624319a",
@@ -1666,8 +1677,8 @@
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
    "kierunek": "Cyfryzacja przemysłu, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "295b9f94d891",
@@ -1886,8 +1897,8 @@
    "supervisor": "dr inż. Łukasz Gryko",
    "kierunek": "Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "b37be008be51",
@@ -2150,8 +2161,8 @@
    "supervisor": "dr inż. Mateusz Prorok",
    "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
    "rodzaj": "symulacyjno-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "861b09a48aa0",
@@ -2403,8 +2414,8 @@
    "supervisor": "dr inż. Andrzej Zankiewicz",
    "kierunek": "Elektronika i telekomunikacja",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "fb652b6fb8ef",
@@ -2418,5 +2429,5 @@
    "status": "wolny"
   }
  ],
- "updated_at": "2026-12-11T12:01:11Z"
+ "updated_at": "2026-12-14T13:45:37Z"
 }
