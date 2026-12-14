@@ -687,5 +687,18 @@
   "kierunek": "Elektronika i telekomunikacja",
   "rodzaj": "projektowo-eksperymentalna",
   "status": "temat zajęty"
+ },
+ {
+  "type": "taken",
+  "ts": "2026-12-14T14:15:00Z",
+  "detected_at": "2026-12-14T14:15:40Z",
+  "key": "432e3d2c54f5",
+  "number": 52,
+  "title": "Badanie efektywności systemów transportu międzyoperacyjnego w fabryce cyfrowej",
+  "supervisor": "dr inż. Roman Trochimczuk",
+  "department": "Katedra Automatyki i Robotyki",
+  "kierunek": "Cyfryzacja przemysłu",
+  "rodzaj": "teoretyczno-projektowo-symulacyjno-eksperymentalna",
+  "status": "temat zajęty"
  }
 ]
