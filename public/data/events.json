@@ -700,5 +700,57 @@
   "kierunek": "Cyfryzacja przemysłu",
   "rodzaj": "teoretyczno-projektowo-symulacyjno-eksperymentalna",
   "status": "temat zajęty"
+ },
+ {
+  "type": "taken",
+  "ts": "2026-12-15T13:09:47Z",
+  "detected_at": "2026-12-15T13:15:40Z",
+  "key": "28eff959dd24",
+  "number": 41,
+  "title": "Analiza bilansu energetycznego i koncepcja autonomicznego systemu zasilania sezonowej osady glampingowej z wykorzystaniem instalacji fotowoltaicznej i magazynu energii",
+  "supervisor": "dr inż. Helena Rusak",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+  "rodzaj": "projektowo-symulacyjna",
+  "status": "temat zajęty"
+ },
+ {
+  "type": "taken",
+  "ts": "2026-12-15T13:09:47Z",
+  "detected_at": "2026-12-15T13:15:40Z",
+  "key": "6414f703f3ac",
+  "number": 44,
+  "title": "Wpływ konfiguracji technicznej farmy fotowoltaicznej na uzysk energii i opłacalność inwestycji",
+  "supervisor": "dr inż. Helena Rusak",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+  "rodzaj": "",
+  "status": "temat zajęty"
+ },
+ {
+  "type": "taken",
+  "ts": "2026-12-15T13:09:47Z",
+  "detected_at": "2026-12-15T13:15:40Z",
+  "key": "412964d7d29f",
+  "number": 46,
+  "title": "Projekt i wykonanie stanowiska laboratoryjnego do badania cyfrowego przekaźnika kierunkowego",
+  "supervisor": "dr inż. Dariusz Sajewicz",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Elektrotechnika, Elektrotechnika dualna",
+  "rodzaj": "projektowa",
+  "status": "temat zajęty"
+ },
+ {
+  "type": "taken",
+  "ts": "2026-12-15T13:09:47Z",
+  "detected_at": "2026-12-15T13:15:40Z",
+  "key": "c6a456913ac8",
+  "number": 52,
+  "title": "Projekt koncepcyjny i modernizacja stanowiska laboratoryjnego do badania automatyki samoczynnego częstotliwościowego odciążania",
+  "supervisor": "dr inż. Dariusz Sajewicz",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Elektrotechnika, Elektrotechnika dualna",
+  "rodzaj": "teoretyczno-projektowa",
+  "status": "temat zajęty"
  }
 ]

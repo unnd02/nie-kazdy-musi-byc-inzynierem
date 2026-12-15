@@ -1193,8 +1193,8 @@
    "supervisor": "dr inż. Helena Rusak",
    "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
    "rodzaj": "projektowo-symulacyjna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "99443043e11e",
@@ -1226,8 +1226,8 @@
    "supervisor": "dr inż. Helena Rusak",
    "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
    "rodzaj": "",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "c0a0a2a7f4b9",
@@ -1248,8 +1248,8 @@
    "supervisor": "dr inż. Dariusz Sajewicz",
    "kierunek": "Elektrotechnika, Elektrotechnika dualna",
    "rodzaj": "projektowa",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "101c1ed96c5a",
@@ -1314,8 +1314,8 @@
    "supervisor": "dr inż. Dariusz Sajewicz",
    "kierunek": "Elektrotechnika, Elektrotechnika dualna",
    "rodzaj": "teoretyczno-projektowa",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "fa74cbfd4a1e",
@@ -2429,5 +2429,5 @@
    "status": "wolny"
   }
  ],
- "updated_at": "2026-12-14T14:15:40Z"
+ "updated_at": "2026-12-15T13:15:40Z"
 }
