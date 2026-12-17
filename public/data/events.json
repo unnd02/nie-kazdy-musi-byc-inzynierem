@@ -752,5 +752,18 @@
   "kierunek": "Elektrotechnika, Elektrotechnika dualna",
   "rodzaj": "teoretyczno-projektowa",
   "status": "temat zajęty"
+ },
+ {
+  "type": "taken",
+  "ts": "2026-12-17T10:52:18Z",
+  "detected_at": "2026-12-17T11:01:05Z",
+  "key": "98fe579a3a32",
+  "number": 33,
+  "title": "Opracowanie projektu oraz analiza pracy elektrowni PV oraz wiatrowej w układzie cable pooling",
+  "supervisor": "dr hab. inż. Jacek Kusznier, prof. PB",
+  "department": "Katerda Fotoniki, Elektroniki i Techniki Świetlnej",
+  "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+  "rodzaj": "projektowo-symulacyjno-eksperymentalna",
+  "status": "temat zajęty"
  }
 ]

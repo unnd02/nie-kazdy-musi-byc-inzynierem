@@ -2062,8 +2062,8 @@
    "supervisor": "dr hab. inż. Jacek Kusznier, prof. PB",
    "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
    "rodzaj": "projektowo-symulacyjno-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "5213e8045b29",
@@ -2429,5 +2429,5 @@
    "status": "wolny"
   }
  ],
- "updated_at": "2026-12-15T13:15:40Z"
+ "updated_at": "2026-12-17T11:01:05Z"
 }
