@@ -163,8 +163,19 @@
    "status": "wolny"
   },
   {
-   "key": "710fbe19820a",
+   "key": "e49cc3abc895",
    "number": 10,
+   "title": "Opracowanie dwuosiowego elektromagnetycznego mechanizmu pozycjonowania kątowego",
+   "department": "Katedra Automatyki i Robotyki",
+   "supervisor": "dr inż. Marian Gilewski",
+   "kierunek": "",
+   "rodzaj": "",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
+   "key": "710fbe19820a",
+   "number": 11,
    "title": "Projekt płytki uruchomieniowej z mikrokontrolerem AVR umożliwiającej zdalne konfigurowanie zewnętrznych układów peryferyjnych",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Lech Jarosław Grodzki",
@@ -175,7 +186,7 @@
   },
   {
    "key": "7d39a5cdd778",
-   "number": 11,
+   "number": 12,
    "title": "Program z interfejsem graficznym do zdalnego konfigurowania zestawu uruchomieniowego z mikrokontrolerem AVR",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Lech Jarosław Grodzki",
@@ -186,7 +197,7 @@
   },
   {
    "key": "5d7519d49376",
-   "number": 12,
+   "number": 13,
    "title": "Projekt i wykonanie uniwersalnego mikroprocesorowego sterownika oświetlenia schodowego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Lech Jarosław Grodzki",
@@ -197,7 +208,7 @@
   },
   {
    "key": "2607730479ca",
-   "number": 13,
+   "number": 14,
    "title": "Komputer pokładowy do ciągnika Massey Ferguson serii 3xxx",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Lech Jarosław Grodzki",
@@ -208,7 +219,7 @@
   },
   {
    "key": "d81af595020e",
-   "number": 14,
+   "number": 15,
    "title": "Projekt i wykonanie urządzenia wspomagającego naukę gry na gitarze akustycznej",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Andrzej Karpiuk",
@@ -219,7 +230,7 @@
   },
   {
    "key": "46ec12182d42",
-   "number": 15,
+   "number": 16,
    "title": "Projekt i wykonanie zautomatyzowanego modelu szklarni z systemem monitorowania parametrów środowiskowych",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Rafał Kociszewski",
@@ -230,7 +241,7 @@
   },
   {
    "key": "30c1bc7c38b2",
-   "number": 16,
+   "number": 17,
    "title": "Projekt i implementacja mikroprocesorowego systemu sterowania i monitorowania napędu z przemiennikiem częstotliwości",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Rafał Kociszewski",
@@ -241,7 +252,7 @@
   },
   {
    "key": "d85343732ca4",
-   "number": 17,
+   "number": 18,
    "title": "Integracja systemów bezpieczeństwa mienia i kontroli dostępu z przemysłowymi układami automatyki i wizualizacji",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Rafał Kociszewski",
@@ -252,7 +263,7 @@
   },
   {
    "key": "d992bb8486a2",
-   "number": 18,
+   "number": 19,
    "title": "Cykliczna praca układu napełniania i opróżniania zbiornika materiałem płynnym według przyjętej sekwencji zdarzeń",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Kotowski",
@@ -263,7 +274,7 @@
   },
   {
    "key": "014a74663bd5",
-   "number": 19,
+   "number": 20,
    "title": "Realizacja układu sterowania z uczeniem iteracyjnym trajektorią ruchu manipulatora przemysłowego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "prof. dr hab. inż. Arkadiusz Mystkowski",
@@ -274,7 +285,7 @@
   },
   {
    "key": "574eb82d52b6",
-   "number": 20,
+   "number": 21,
    "title": "Realizacja przenośnego układu do pomiaru i analizy sygnałów drgań mechanicznych",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "prof. dr hab. inż. Arkadiusz Mystkowski",
@@ -285,7 +296,7 @@
   },
   {
    "key": "7e4d4a134397",
-   "number": 21,
+   "number": 22,
    "title": "Realizacja przenośnego układu do pomiaru i analizy sygnałów temperatury węzła kinematycznego maszyny",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "prof. dr hab. inż. Arkadiusz Mystkowski",
@@ -296,7 +307,7 @@
   },
   {
    "key": "e34755db94b4",
-   "number": 22,
+   "number": 23,
    "title": "Symulacja modelu magazynu z kompletacją zamówień – analiza strategii składowania i kompletacji",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "prof. dr hab. inż. Arkadiusz Mystkowski",
@@ -307,7 +318,7 @@
   },
   {
    "key": "d1e5630b4802",
-   "number": 23,
+   "number": 24,
    "title": "Cyfrowy bliźniak i fizyczny model linii transportowo-sortującej – projekt, model wirtualny, sterowanie PLC i wizualizacja HMI",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "prof. dr hab. inż. Arkadiusz Mystkowski",
@@ -318,7 +329,7 @@
   },
   {
    "key": "31bfab7f936c",
-   "number": 24,
+   "number": 25,
    "title": "Analiza częstoliwościowa układów dynamicznych w programie DASYLab",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Krzysztof Rogowski",
@@ -329,7 +340,7 @@
   },
   {
    "key": "3ea6cb9b6a8f",
-   "number": 25,
+   "number": 26,
    "title": "Analiza wpływu opóźnień czasowych na właściwości układów regulacji automatycznej",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Krzysztof Rogowski",
@@ -340,7 +351,7 @@
   },
   {
    "key": "e2adb5e9d0b3",
-   "number": 26,
+   "number": 27,
    "title": "Detekcja i kompensacja opóźnienia czasowego w cyfrowym układzie regulacji",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Krzysztof Rogowski",
@@ -351,7 +362,7 @@
   },
   {
    "key": "4d297d92efb7",
-   "number": 27,
+   "number": 28,
    "title": "Opracowanie programu w środowisku MATLAB do wizualizacji i sterowania układu regulacji ciśnienia",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Krzysztof Rogowski",
@@ -362,7 +373,7 @@
   },
   {
    "key": "6ede32b7e938",
-   "number": 28,
+   "number": 29,
    "title": "Integracja programu DASYLab z cyfrowymi przyrządami laboratoryjnymi",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Krzysztof Rogowski",
@@ -373,7 +384,7 @@
   },
   {
    "key": "4978e6e03635",
-   "number": 29,
+   "number": 30,
    "title": "Projekt i wykonanie mikroprocesorowego modelu wózka transportowego AGV z matrycowym czujnikiem laserowym Time-of-Flight oraz mobilnym interfejsem wizualizacji",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "prof. dr hab. inż. Łukasz Sajewski",
@@ -384,7 +395,7 @@
   },
   {
    "key": "0e3b8b484adc",
-   "number": 30,
+   "number": 31,
    "title": "Sterowanie zaworem trójdrożnym-mieszającym z wykorzystaniem systemu mikroprocesorowego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "prof. dr hab. inż. Łukasz Sajewski",
@@ -395,7 +406,7 @@
   },
   {
    "key": "4f0a72af43d2",
-   "number": 31,
+   "number": 32,
    "title": "Zdalny dostęp do systemu PLC przez OPC",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "prof. dr hab. inż. Łukasz Sajewski",
@@ -406,7 +417,7 @@
   },
   {
    "key": "258ad83ff46a",
-   "number": 32,
+   "number": 33,
    "title": "Integracja sterownika PLC z wybranym systemem automatyki budynkowej",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "prof. dr hab. inż. Łukasz Sajewski",
@@ -417,7 +428,7 @@
   },
   {
    "key": "d69f6c91bcf7",
-   "number": 33,
+   "number": 34,
    "title": "Projekt i wykonanie zautomatyzowanego systemu magazynowania z autoryzacją i aplikacją sterującą",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "prof. dr hab. inż. Łukasz Sajewski",
@@ -428,7 +439,7 @@
   },
   {
    "key": "2ab1334f9916",
-   "number": 34,
+   "number": 35,
    "title": "Opracowanie generatora sygnałów z wykorzystaniem oprogramowania LabView i wielofunkcyjnej karty pomiarowej",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr hab. inż. Mirosław Świercz, prof. PB",
@@ -439,7 +450,7 @@
   },
   {
    "key": "722f22b39ff4",
-   "number": 35,
+   "number": 36,
    "title": "Identyfikacja parametryczna ciągłych modeli wybranych obiektów fizycznych",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr hab. inż. Mirosław Świercz, prof. PB",
@@ -450,7 +461,7 @@
   },
   {
    "key": "c0a6a051c5e3",
-   "number": 36,
+   "number": 37,
    "title": "Stanowisko multimedialne – przetworniki analogowo-cyfrowe w systemach pomiarowych",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr hab. inż. Mirosław Świercz, prof. PB",
@@ -461,7 +472,7 @@
   },
   {
    "key": "6889ad8af88b",
-   "number": 37,
+   "number": 38,
    "title": "Projekt i numeryczne badania kinematyki i dynamiki wielobryłowego mechanizmu analogu stawu skokowego dedykowanego do pedipulatora maszyny kroczącej",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -472,7 +483,7 @@
   },
   {
    "key": "e01af92766b5",
-   "number": 38,
+   "number": 39,
    "title": "Projekt i numeryczne badania kinematyki i dynamiki wielobryłowego mechanizmu analogu stawu biodrowego dedykowanego do pedipulatora maszyny kroczącej",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -483,7 +494,7 @@
   },
   {
    "key": "639876319aac",
-   "number": 39,
+   "number": 40,
    "title": "Projekt i budowa systemu szybkiej wymiany efektora końcowego do robota przemysłowego UR5",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -494,7 +505,7 @@
   },
   {
    "key": "43e3bee2fac8",
-   "number": 40,
+   "number": 41,
    "title": "Modelowanie i symulacja dynamiki mechanizmu wieloczłonowego w oparciu o metodę sztywnych elementów skończonych",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -505,7 +516,7 @@
   },
   {
    "key": "feb12934abb8",
-   "number": 41,
+   "number": 42,
    "title": "Modelowanie i symulacja dynamiki mechanizmu wieloczłonowego z członem elastycznym",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -516,7 +527,7 @@
   },
   {
    "key": "15987d678d36",
-   "number": 42,
+   "number": 43,
    "title": "Projekt aplikacji montażu zautomatyzowanego z wykorzystaniem systemu wizyjnego oraz czujników siły i momentu robota przemysłowego UR5",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -527,7 +538,7 @@
   },
   {
    "key": "cf706776337b",
-   "number": 43,
+   "number": 44,
    "title": "Projekt i wykonanie prototypu podatnego efektora końcowego z wykorzystaniem struktur kratowych do zrobotyzowanego szlifowania delikatnych powierzchni",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -538,7 +549,7 @@
   },
   {
    "key": "cf1e28458d60",
-   "number": 44,
+   "number": 45,
    "title": "Projekt i wykonanie prototypu efektora końcowego z wykorzystaniem techniki Topology Optimization do zrobotyzowanego szlifowania delikatnych powierzchni",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -549,7 +560,7 @@
   },
   {
    "key": "5e94a8c59690",
-   "number": 45,
+   "number": 46,
    "title": "Projekt i wykonanie prototypu robota metamorficznego z pseudozłączami z wykorzystaniem techniki druku 3D",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -560,7 +571,7 @@
   },
   {
    "key": "ff599c4d4c5c",
-   "number": 46,
+   "number": 47,
    "title": "Projekt, optymalizacja parametryczna i wykonanie prototypu robota metamorficznego z pseudozłączami z wykorzystaniem techniki druku 3D",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -571,7 +582,7 @@
   },
   {
    "key": "f4744094afea",
-   "number": 47,
+   "number": 48,
    "title": "Projekt, optymalizacja topologiczna i wykonanie prototypu robota metamorficznego z pseudozłączami z wykorzystaniem techniki druku 3D",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -582,7 +593,7 @@
   },
   {
    "key": "ee04968aec1a",
-   "number": 48,
+   "number": 49,
    "title": "Wykorzystanie metrologicznego skanera 3D FreeScan Combo+ w inżynierii odwrotnej",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -593,7 +604,7 @@
   },
   {
    "key": "ff2b7c4ea309",
-   "number": 49,
+   "number": 50,
    "title": "Zastosowanie skanera 3D SHINING3D FreeScan Combo+ do inspekcji geometrycznej w oprogramowaniu SHINING3D Inspect oraz inżynierii odwrotnej w programie EXModel Pro",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -604,7 +615,7 @@
   },
   {
    "key": "6d791cee00ce",
-   "number": 50,
+   "number": 51,
    "title": "Wykorzystanie cyfrowego bliźniaka w Tecnomatix Plant Simulation do analizy efektywności i rekonfiguracji komponentów linii produkcyjnej",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -615,7 +626,7 @@
   },
   {
    "key": "06027ed9bafc",
-   "number": 51,
+   "number": 52,
    "title": "Analiza i optymalizacja systemu transportu fabryki cyfrowej z wykorzystaniem cyfrowego bliźniaka i robotów mobilnych AGV w środowisku Tecnomatix Plant Simulation",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -626,7 +637,7 @@
   },
   {
    "key": "432e3d2c54f5",
-   "number": 52,
+   "number": 53,
    "title": "Badanie efektywności systemów transportu międzyoperacyjnego w fabryce cyfrowej",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Roman Trochimczuk",
@@ -637,7 +648,7 @@
   },
   {
    "key": "daf745a2dee1",
-   "number": 53,
+   "number": 54,
    "title": "Integracja systemów pokładowych oraz architektura zasilania i transmisji danych w oparciu o dwie magistrale CAN w monolitycznej wiązce pojazdu wyścigowego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Wojciech Wojtkowski",
@@ -648,7 +659,7 @@
   },
   {
    "key": "5277016637fc",
-   "number": 54,
+   "number": 55,
    "title": "Projekt i budowa dwukołowego robota samobalansującego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Wojciech Wojtkowski",
@@ -659,7 +670,7 @@
   },
   {
    "key": "9f0649eae8eb",
-   "number": 55,
+   "number": 56,
    "title": "Opracowanie zestawu laboratoryjnego do szybkiego prototypowania systemów bazujących na mikrokontrolerach z rodziny AVR",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Wojciech Wojtkowski",
@@ -670,7 +681,7 @@
   },
   {
    "key": "bd602e8af56a",
-   "number": 56,
+   "number": 57,
    "title": "Opracowanie metody automatycznej kalibracji narzędzia chirurgicznego w systemie robotycznej chirurgii laparoskopowej",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -681,7 +692,7 @@
   },
   {
    "key": "d42fa634dfa5",
-   "number": 57,
+   "number": 58,
    "title": "Wykorzystanie algorytmów uczenia przez wzmocnienie do opracowania metody sterowania statku kosmicznego z napędem o wysokim impulsie właściwym w manewrach transferu orbitalnego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -692,7 +703,7 @@
   },
   {
    "key": "77d24b56e69f",
-   "number": 58,
+   "number": 59,
    "title": "Opracowanie i budowa prototypu robota do sterowania giętkim endoskopem",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -703,7 +714,7 @@
   },
   {
    "key": "30ad45d5c1d2",
-   "number": 59,
+   "number": 60,
    "title": "Opracowanie i budowa prototypu czujnika dotykowego do zastosowań w robotyce",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -714,7 +725,7 @@
   },
   {
    "key": "6f004be5b47d",
-   "number": 60,
+   "number": 61,
    "title": "Optymalizacja trajektorii robota współpracującego z wykorzystaniem uczenia przez wzmocnienie w zadaniu pisania",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -725,7 +736,7 @@
   },
   {
    "key": "0d356504ecf3",
-   "number": 61,
+   "number": 62,
    "title": "Sterowanie robota autonomicznego za pomocą gestów z wykorzystaniem systemu wizyjnego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -736,7 +747,7 @@
   },
   {
    "key": "3e03c58b15ee",
-   "number": 62,
+   "number": 63,
    "title": "Projekt i wykonanie prototypu efektora końcowego dla robota mobilnego",
    "department": "Katedra Automatyki i Robotyki",
    "supervisor": "dr inż. Adam Wolniakowski",
@@ -2429,5 +2440,5 @@
    "status": "wolny"
   }
  ],
- "updated_at": "2026-12-17T14:01:05Z"
+ "updated_at": "2026-12-18T11:15:40Z"
 }

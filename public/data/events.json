@@ -882,5 +882,18 @@
   "kierunek": "Elektrotechnika, Elektrotechnika dualna",
   "rodzaj": "symulacyjna",
   "status": "temat zajęty"
+ },
+ {
+  "type": "added",
+  "ts": "2026-12-18T11:03:01Z",
+  "detected_at": "2026-12-18T11:15:40Z",
+  "key": "e49cc3abc895",
+  "number": 10,
+  "title": "Opracowanie dwuosiowego elektromagnetycznego mechanizmu pozycjonowania kątowego",
+  "supervisor": "dr inż. Marian Gilewski",
+  "department": "Katedra Automatyki i Robotyki",
+  "kierunek": "",
+  "rodzaj": "",
+  "status": "wolny"
  }
 ]
