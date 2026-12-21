@@ -934,5 +934,31 @@
   "kierunek": "Cyfryzacja przemysłu, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
   "rodzaj": "projektowo-eksperymentalna",
   "status": "temat zajęty"
+ },
+ {
+  "type": "taken",
+  "ts": "2026-12-21T13:41:29Z",
+  "detected_at": "2026-12-21T13:45:41Z",
+  "key": "e49cc3abc895",
+  "number": 10,
+  "title": "Opracowanie dwuosiowego elektromagnetycznego mechanizmu pozycjonowania kątowego",
+  "supervisor": "dr inż. Marian Gilewski",
+  "department": "Katedra Automatyki i Robotyki",
+  "kierunek": "",
+  "rodzaj": "",
+  "status": "temat zajęty"
+ },
+ {
+  "type": "taken",
+  "ts": "2026-12-21T13:41:29Z",
+  "detected_at": "2026-12-21T13:45:41Z",
+  "key": "6a93fb4b3843",
+  "number": 31,
+  "title": "Modernizacja instalacji elektrycznej hurtowni elektrycznej poprzez implementację rozwiązań OZE",
+  "supervisor": "dr hab. inż. Adam Idźkowski, prof. PB",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Ekoenergetyka",
+  "rodzaj": "projektowo-symulacyjna",
+  "status": "temat zajęty"
  }
 ]
