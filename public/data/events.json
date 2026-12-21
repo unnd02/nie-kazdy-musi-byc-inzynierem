@@ -895,5 +895,44 @@
   "kierunek": "",
   "rodzaj": "",
   "status": "wolny"
+ },
+ {
+  "type": "taken",
+  "ts": "2026-12-21T11:41:36Z",
+  "detected_at": "2026-12-21T11:45:41Z",
+  "key": "d1e5630b4802",
+  "number": 24,
+  "title": "Cyfrowy bliźniak i fizyczny model linii transportowo-sortującej – projekt, model wirtualny, sterowanie PLC i wizualizacja HMI",
+  "supervisor": "prof. dr hab. inż. Arkadiusz Mystkowski",
+  "department": "Katedra Automatyki i Robotyki",
+  "kierunek": "Elektronika i telekomunikacja",
+  "rodzaj": "projektowo-symulacyjna",
+  "status": "temat zajęty"
+ },
+ {
+  "type": "taken",
+  "ts": "2026-12-21T11:41:36Z",
+  "detected_at": "2026-12-21T11:45:41Z",
+  "key": "9f0649eae8eb",
+  "number": 56,
+  "title": "Opracowanie zestawu laboratoryjnego do szybkiego prototypowania systemów bazujących na mikrokontrolerach z rodziny AVR",
+  "supervisor": "dr inż. Wojciech Wojtkowski",
+  "department": "Katedra Automatyki i Robotyki",
+  "kierunek": "Cyfryzacja przemysłu, Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
+  "rodzaj": "projektowo-eksperymentalna",
+  "status": "temat zajęty"
+ },
+ {
+  "type": "taken",
+  "ts": "2026-12-21T11:41:36Z",
+  "detected_at": "2026-12-21T11:45:41Z",
+  "key": "bd602e8af56a",
+  "number": 57,
+  "title": "Opracowanie metody automatycznej kalibracji narzędzia chirurgicznego w systemie robotycznej chirurgii laparoskopowej",
+  "supervisor": "dr inż. Adam Wolniakowski",
+  "department": "Katedra Automatyki i Robotyki",
+  "kierunek": "Cyfryzacja przemysłu, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
+  "rodzaj": "projektowo-eksperymentalna",
+  "status": "temat zajęty"
  }
 ]

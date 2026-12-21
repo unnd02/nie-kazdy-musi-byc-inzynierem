@@ -324,8 +324,8 @@
    "supervisor": "prof. dr hab. inż. Arkadiusz Mystkowski",
    "kierunek": "Elektronika i telekomunikacja",
    "rodzaj": "projektowo-symulacyjna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "31bfab7f936c",
@@ -676,8 +676,8 @@
    "supervisor": "dr inż. Wojciech Wojtkowski",
    "kierunek": "Cyfryzacja przemysłu, Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "bd602e8af56a",
@@ -687,8 +687,8 @@
    "supervisor": "dr inż. Adam Wolniakowski",
    "kierunek": "Cyfryzacja przemysłu, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "d42fa634dfa5",
@@ -2440,5 +2440,5 @@
    "status": "wolny"
   }
  ],
- "updated_at": "2026-12-18T11:15:40Z"
+ "updated_at": "2026-12-21T11:45:41Z"
 }
