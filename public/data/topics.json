@@ -1116,8 +1116,8 @@
    "supervisor": "dr inż. Marek Tomasz Korzeniewski",
    "kierunek": "Cyfryzacja przemysłu, Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna, Elektronika i telekomunikacja",
    "rodzaj": "projektowo-eksperymentalna",
-   "taken": false,
-   "status": "wolny"
+   "taken": true,
+   "status": "temat zajęty"
   },
   {
    "key": "a9cc457ed9d9",
@@ -1406,9 +1406,9 @@
    "status": "temat zajęty"
   },
   {
-   "key": "3d8abbb73eec",
+   "key": "787a3aa00219",
    "number": 60,
-   "title": "Modernizacja stanowiska laboratoryjnego orzeznaczonego do badania zintegrowanego przekaźnika zabezpieczeniowo-sterującego pracującego w miejscu przyłączenia OZE",
+   "title": "Modernizacja stanowiska laboratoryjnego przeznaczonego do badania zintegrowanego przekaźnika zabezpieczeniowo-sterującego pracującego w miejscu przyłączenia OZE",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Robert Adam Sobolewski",
    "kierunek": "Elektrotechnika, Elektrotechnika dualna",
@@ -1571,8 +1571,85 @@
    "status": "temat zajęty"
   },
   {
-   "key": "960d6d20cf1d",
+   "key": "bea8d7703f2e",
    "number": 75,
+   "title": "Wpływ prosumenckich magazynów energii na warunki przyłączenia mikroinstalacji do sieci dystrybucyjnej niskiego napięcia",
+   "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+   "supervisor": "dr inż. Marcin Andrzej Sulkowski",
+   "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+   "rodzaj": "teoretyczno-symulacyjna",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
+   "key": "5e81aae49466",
+   "number": 76,
+   "title": "Analiza możliwości ograniczania kosztów zakupu energii elektrycznej w obiektach oświatowych przy wykorzystaniu nowoczesnych rozwiązań technicznych oraz systemów taryfowych",
+   "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+   "supervisor": "dr inż. Marcin Andrzej Sulkowski",
+   "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+   "rodzaj": "teoretyczno-symulacyjna",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
+   "key": "1a7395d1becf",
+   "number": 77,
+   "title": "Modernizacja instalacji elektrycznej w hali hodowlanej przeznaczonej dla bydła z wykorzystaniem OZE",
+   "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+   "supervisor": "dr inż. Marcin Andrzej Sulkowski",
+   "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+   "rodzaj": "teoretyczno-projektowa",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
+   "key": "efea4c1ce130",
+   "number": 78,
+   "title": "Poprawa niezawodności zasilania infrastruktury technicznej stacji uzdatnienia wody przy wykorzystaniu nowoczesnych rozwiązań technicznych",
+   "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+   "supervisor": "dr inż. Marcin Andrzej Sulkowski",
+   "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+   "rodzaj": "teoretyczno-projektowa",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
+   "key": "5a3757275657",
+   "number": 79,
+   "title": "Modernizacja sieci elektroenergetycznej nN na terenie wiejskim z wykorzystaniem lokalnych magazynów energii jako elementu stabilizującego przepływy w sieci",
+   "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+   "supervisor": "dr inż. Marcin Andrzej Sulkowski",
+   "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+   "rodzaj": "teoretyczno-projektowa",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
+   "key": "a00011121d6d",
+   "number": 80,
+   "title": "Projekt instalacji elektrycznej w obiekcie żłobka z uwzględnieniem zasad projektowania uniwersalnego",
+   "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+   "supervisor": "dr inż. Marcin Andrzej Sulkowski",
+   "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+   "rodzaj": "teoretyczno-projektowa",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
+   "key": "67eba4ec0512",
+   "number": 81,
+   "title": "Ocena możliwości poprawy wskaźnika autokonsumpcji w wybranych obiektach sportowych przy wykorzystaniu BESS",
+   "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+   "supervisor": "dr inż. Marcin Andrzej Sulkowski",
+   "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
+   "rodzaj": "teoretyczno-symulacyjna",
+   "taken": false,
+   "status": "wolny"
+  },
+  {
+   "key": "960d6d20cf1d",
+   "number": 82,
    "title": "Opracowanie stanowiska laboratoryjnego do badania czujnika indukcyjnego przemieszczeń liniowych",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1583,7 +1660,7 @@
   },
   {
    "key": "802b2caba33a",
-   "number": 76,
+   "number": 83,
    "title": "Opracowanie generatora funkcyjnego z wyjściem mocy",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1594,7 +1671,7 @@
   },
   {
    "key": "8b7efa0851d7",
-   "number": 77,
+   "number": 84,
    "title": "Opracowanie rozproszonego systemu pomiarowego opartego na komunikacji bezprzewodowej",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1605,7 +1682,7 @@
   },
   {
    "key": "4314a01a1ec6",
-   "number": 78,
+   "number": 85,
    "title": "Opracowanie modelu wielokanałowej karty pomiarowej",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1616,7 +1693,7 @@
   },
   {
    "key": "9fe995d92ce9",
-   "number": 79,
+   "number": 86,
    "title": "Opracowanie modelu pieca kalibracyjnego do badania czujników temperatury",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1627,7 +1704,7 @@
   },
   {
    "key": "7ba890686c71",
-   "number": 80,
+   "number": 87,
    "title": "Modernizacja stanowiska laboratoryjnego do pomiaru drgań",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1638,7 +1715,7 @@
   },
   {
    "key": "dce461b2688d",
-   "number": 81,
+   "number": 88,
    "title": "Klasyfikacja dźwięków otoczenia z wykorzystaniem TinyML",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1649,7 +1726,7 @@
   },
   {
    "key": "41786624319a",
-   "number": 82,
+   "number": 89,
    "title": "Wykrywanie anomalii w pracy wentylatora z wykorzystaniem TinyML",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1660,7 +1737,7 @@
   },
   {
    "key": "c61bf5c300e6",
-   "number": 83,
+   "number": 90,
    "title": "Projekt i wykonanie stanowiska do badania czujników pola magnetycznego z wykorzystaniem cewek Helmholtza",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1671,7 +1748,7 @@
   },
   {
    "key": "5e2d8b67ecec",
-   "number": 84,
+   "number": 91,
    "title": "Opracowanie systemu wykrywania obecności osób z wykorzystaniem radaru mmWave",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1682,7 +1759,7 @@
   },
   {
    "key": "80968e949960",
-   "number": 85,
+   "number": 92,
    "title": "Opracowanie bezprzewodowej sieci czujników do monitorowania warunków środowiskowych",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Wojciech Walendziuk, prof. PB",
@@ -1693,7 +1770,7 @@
   },
   {
    "key": "295b9f94d891",
-   "number": 86,
+   "number": 93,
    "title": "Analiza rozkładu temperatury w stanie nieustalonym w przewodzie sieci trakcyjnej ze zmiennym współczynnikiem przejmowania ciepła",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Marek Zaręba",
@@ -1704,7 +1781,7 @@
   },
   {
    "key": "5e3076c4a9af",
-   "number": 87,
+   "number": 94,
    "title": "Analiza rozkładu temperatury w stanie nieustalonym w przewodzie sieci trakcyjnej z uwzględnieniem zmiennego przekroju przewodu",
    "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
    "supervisor": "dr hab. inż. Marek Zaręba",
@@ -2440,5 +2517,5 @@
    "status": "wolny"
   }
  ],
- "updated_at": "2026-12-21T13:45:41Z"
+ "updated_at": "2026-12-22T09:01:09Z"
 }
