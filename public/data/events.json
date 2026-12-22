@@ -1077,5 +1077,18 @@
   "kierunek": "Ekoenergetyka, Elektrotechnika, Elektrotechnika dualna",
   "rodzaj": "teoretyczno-symulacyjna",
   "status": "wolny"
+ },
+ {
+  "type": "added",
+  "ts": "2026-12-22T11:58:55Z",
+  "detected_at": "2026-12-22T12:01:13Z",
+  "key": "220c215a5373",
+  "number": 36,
+  "title": "Analiza symulacyjna wysokoprądowego przekształtnika rezonansowego LLC",
+  "supervisor": "dr inż. Krzysztof Kulikowski",
+  "department": "Katedra Elektrotechniki, Energoelektroniki i Elektroenergetyki",
+  "kierunek": "Elektrotechnika, Elektrotechnika dualna",
+  "rodzaj": "teoretyczno-symulacyjna",
+  "status": "temat zajęty"
  }
 ]
